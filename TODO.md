@@ -49,8 +49,8 @@ before 2026-08-18, where the lone responsibility duplicated accomplishments[0] v
 
 **`blurbs` — the same gig retold per role.** A `{tier: prose}` object, one entry per
 declared tier, each retelling the engagement from that role's angle so a reader who
-selected "DevOps" gets the DevOps story. Denser than an accomplishment; the good ones
-run 300–600 characters. The only narrative field.
+selected "DevOps" gets the DevOps story. Denser than an accomplishment; at most 600 characters, with no minimum: a gig with
+less to say gets a shorter blurb, never filler. The only narrative field.
 
 #### Volume, scaled to the engagement
 
