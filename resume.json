@@ -312,6 +312,10 @@
         {
           "skillName": "mysql",
           "relevance": 8
+        },
+        {
+          "skillName": "ci/cd",
+          "relevance": 4
         }
       ]
     },
@@ -903,6 +907,10 @@
         {
           "skillName": "node",
           "relevance": 4
+        },
+        {
+          "skillName": "ci/cd",
+          "relevance": 6
         }
       ],
       "blurbs": {
@@ -1478,6 +1486,10 @@
         {
           "skillName": "javascript",
           "relevance": 10
+        },
+        {
+          "skillName": "ci/cd",
+          "relevance": 2
         }
       ]
     },
@@ -1886,6 +1898,10 @@
         {
           "skillName": "mysql",
           "relevance": 10
+        },
+        {
+          "skillName": "ci/cd",
+          "relevance": 3
         }
       ]
     },
@@ -3323,25 +3339,6 @@
       "relevance": 6,
       "expertise": 7,
       "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller"
-    },
-    {
-      "_id": "95744d4e-e276-54e9-a4c7-129754a35513",
-      "sname": "asyncawait",
-      "name": "async/await",
-      "description": "The async function declaration defines an asynchronous function, which returns an AsyncFunction object. An asynchronous function is a function which operates asynchronously via the event loop, using an implicit Promise to return its result. But the syntax and structure of your code using async functions is much more like using standard synchronous functions.",
-      "category": "Design Patterns",
-      "kind": "concept",
-      "tiers": [
-        "DevOps",
-        "Back End",
-        "Front End",
-        "Software Engineer",
-        "User Experience",
-        "User Interface"
-      ],
-      "relevance": 5,
-      "expertise": 4,
-      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
     },
     {
       "_id": "b41c55cd-8841-53f4-b82f-1748dde43620",
