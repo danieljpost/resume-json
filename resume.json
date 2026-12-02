@@ -2475,7 +2475,7 @@
       "name": "Magento, now Adobe Commerce",
       "description": "a flexible and scalable commerce platform that lets you create uniquely personalized B2B and B2C experiences",
       "category": "Frameworks",
-      "kind": "platform",
+      "kind": "framework",
       "tiers": [
         "Back End",
         "Front End",
@@ -4511,7 +4511,7 @@
       "name": "Drupal",
       "description": "An open-source content management framework written in PHP, used for everything from personal blogs to enterprise sites",
       "category": "Frameworks",
-      "kind": "platform",
+      "kind": "framework",
       "tiers": [
         "Back End",
         "Front End",
@@ -4529,7 +4529,7 @@
       "name": "WordPress",
       "description": "An open-source content management system written in PHP, powering a large share of the public web",
       "category": "Frameworks",
-      "kind": "platform",
+      "kind": "framework",
       "tiers": [
         "Back End",
         "Front End",
