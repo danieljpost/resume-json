@@ -2440,7 +2440,7 @@
       "sname": "twilio",
       "name": "Twilio",
       "description": "a cloud communications service which provides programmable communication tools for making and receiving phone calls, sending and receiving text messages, and performing other communication functions",
-      "category": "Operating Systems",
+      "category": "Cloud Technologies",
       "kind": "platform",
       "tiers": [
         "Administrator",
@@ -2707,8 +2707,7 @@
       ],
       "relevance": 4,
       "expertise": 8,
-      "url": "https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping",
-      "blurb": "I've built dozens of applications using MySQL ranging from hand-written SQL statements through complex system refactors including multiple tables and using various database abstraction tools like Doctrine and Gii"
+      "url": "https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping"
     },
     {
       "_id": "d3c55aaa-33cc-53fc-ac65-fb58e8168ac7",
@@ -2897,9 +2896,9 @@
       "url": "https://httpd.apache.org"
     },
     {
-      "_id": "0548af61-d94a-5c31-94ee-46cf30593b5b",
-      "sname": "lighthttpd",
-      "name": "Apache HTTPD",
+      "_id": "b88fb374-472b-53af-8451-d5887c79982b",
+      "sname": "lighttpd",
+      "name": "lighttpd",
       "description": "lighttpd (pronounced /lighty/) is a secure, fast, compliant, and very flexible web server that has been optimized for high-performance environments. lighttpd uses memory and CPU efficiently and has lower resource use than other popular web servers. Its advanced feature-set (FastCGI, CGI, Auth, Output-Compression, URL-Rewriting and much more) make lighttpd the perfect web server for all systems, small and large.",
       "category": "Servers",
       "kind": "tool",
