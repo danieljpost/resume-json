@@ -135,6 +135,10 @@
       {
         "skillName": "mysql",
         "relevance": 8
+      },
+      {
+        "skillName": "ci/cd",
+        "relevance": 4
       }
     ]
   },
@@ -726,6 +730,10 @@
       {
         "skillName": "node",
         "relevance": 4
+      },
+      {
+        "skillName": "ci/cd",
+        "relevance": 6
       }
     ],
     "blurbs": {
@@ -1301,6 +1309,10 @@
       {
         "skillName": "javascript",
         "relevance": 10
+      },
+      {
+        "skillName": "ci/cd",
+        "relevance": 2
       }
     ]
   },
@@ -1709,6 +1721,10 @@
       {
         "skillName": "mysql",
         "relevance": 10
+      },
+      {
+        "skillName": "ci/cd",
+        "relevance": 3
       }
     ]
   },
