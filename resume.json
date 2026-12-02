@@ -559,7 +559,7 @@
       "shortDesc": "Analyze and correct code inconsistencies between interconnected modules in React / TypeScript application. Translate design documents into working code. Focus on learning relationships and common elements of multiple modules in large e-commerce project in React / Typescript. Solve problems, build and improve features in legacy e-commerce solution.",
       "longDesc": "Fixme",
       "blurbs": {
-        "Data": ""
+        "Data": "Traced e-commerce orders through the Magento and MySQL back end of UNFI Easy Options, on a team of about five. Debugged order tracking, improved catalog features, and diagnosed performance problems while upgrading modules to keep pace with the PHP platform."
       },
       "responsibilities": [
         "Attend Stand Up meetings",
