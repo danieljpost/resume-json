@@ -28,7 +28,7 @@ INDENT = 2  # what bare `jq .` emits
 
 # What sort of thing a skill record is; see "Skill kinds" in TODO.md.
 SKILL_KINDS = {"language", "framework", "tool", "platform", "protocol",
-               "practice", "concept", "soft-skill"}
+               "practice", "concept", "soft-skill", "datastore"}
 # What a `supports` entry may point at.
 SUPPORTABLE_KINDS = {"practice", "concept"}
 

@@ -65,6 +65,7 @@ Every record in skills.json carries a `kind`, which says what sort of thing it i
 | `framework` | framework or library that code is built on | `react` |
 | `tool` | product that is installed or used | `argocd` |
 | `platform` | operating system, runtime, or hosted service | `aws` |
+| `datastore` | database, cache, or other store that data lives in | `postgres` |
 | `protocol` | protocol, standard, or regulation | `oauth` |
 | `practice` | something I do | `ci/cd` |
 | `concept` | pattern, technique, or idea applied | `microservices` |
