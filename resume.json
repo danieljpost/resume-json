@@ -3544,6 +3544,9 @@
       "description": "Xdebug is an extension for PHP to assist with debugging and development",
       "category": "Development Tools",
       "kind": "tool",
+      "supports": [
+        "root cause analysis"
+      ],
       "tiers": [
         "Administrator",
         "DevOps",
@@ -3645,6 +3648,9 @@
       "description": "Sentry is an open-source error tracking tool that helps you monitor and fix crashes in real time",
       "category": "Performance Tools",
       "kind": "tool",
+      "supports": [
+        "root cause analysis"
+      ],
       "tiers": [
         "Administrator",
         "DevOps",
@@ -3668,6 +3674,9 @@
       "description": "Monitoring tool",
       "category": "Performance Tools",
       "kind": "tool",
+      "supports": [
+        "root cause analysis"
+      ],
       "tiers": [
         "Administrator",
         "DevOps",
@@ -4374,6 +4383,10 @@
       "description": "An open-source system for automating deployment, scaling, and management of containerized applications",
       "category": "Cloud Technologies",
       "kind": "tool",
+      "supports": [
+        "platform-engineering",
+        "blue-green-deployment"
+      ],
       "tiers": [
         "DevOps",
         "Back End",
@@ -4845,6 +4858,9 @@
       "description": "A package manager for Kubernetes that templates and versions application manifests as installable charts",
       "category": "Deployment Tools",
       "kind": "tool",
+      "supports": [
+        "platform-engineering"
+      ],
       "tiers": [
         "DevOps",
         "Back End",
@@ -4914,7 +4930,8 @@
       "category": "Security",
       "kind": "tool",
       "supports": [
-        "supply chain security"
+        "supply chain security",
+        "penetration-testing-remediation"
       ],
       "tiers": [
         "DevOps",
@@ -5477,13 +5494,6 @@
       "type": "client",
       "fullname": "Visible Customer",
       "url": "https://visiblecustomer.com"
-    },
-    {
-      "_id": "0ba1d7f3-d963-5345-b843-1b757620508e",
-      "name": "irishtitan",
-      "type": "recruiter",
-      "fullname": "Irish Titan",
-      "url": "https://irishtitan.com"
     },
     {
       "_id": "2beadf60-48fe-5661-82fc-52ce23c805ed",
