@@ -1,0 +1,16 @@
+{
+  "about": "The summary paragraph shown at the top of the resume, keyed by tier.",
+  "intros": {
+    "Administrator": "Systems Administrator with years of hands-on experience supporting, automating, and optimizing mission critical information systems.",
+    "DevOps": "Skilled DevOps Engineer with years of hands-on experience supporting, automating, and optimizing mission critical deployments in the cloud, leveraging configuration management, CI/CD, and DevOps processes.",
+    "Back End": "I have years of experience creating software using APIs, Databases, HTML and CSS, JavaScript, and PHP and other languages. I'm passionate about performance, robustness, and maintainability in code, as well as integrity and collaboration in teams.",
+    "Front End": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent Front End developer.",
+    "User Experience": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent User Experience developer.",
+    "User Interface": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent User Experience developer.",
+    "Software Engineer": "Skilled and results-oriented Software Engineer with more than 15 years of experience working in a variety of environments with a breadth of programs and technologies.",
+    "Business": "It is my business to help your business get more work done with less effort, saving you money in the long run.",
+    "Consulting": "I have decades of experience creating software for and on the Internet. I believe in clear, forthright, and unambiguous communication and am passionate about performance, robustness, and maintainability in code, as well as integrity and collaboration in teams.",
+    "Instructor": "I have over 10 years of experience using Web technology. The best parts of that experience have always been when I could share or explain something complex to a junior developer, or when I could help solve a particularly puzzling problem. ",
+    "Team Lead": "A leader plans for goals and challenges rather than responding to them. I am eager to use my broad experience and knowledge to help me lead your product development team to success."
+  }
+}
