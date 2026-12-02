@@ -212,10 +212,15 @@ def main() -> int:
 
     for g in gigs:
         gid = g.get("_id", "<no id>")
-        gt = g.get("tiers") or []
+        declared = g.get("tiers")
+        # `tiers: []` is deliberate: a gig with no tech role (package handler,
+        # the catch-all "other") that no role resume ever shows. A missing or
+        # null `tiers` is an omission, and an error.
+        hidden = declared == []
+        gt = declared or []
 
-        if not gt:
-            err(f"gig {gid}: declares no tiers")
+        if not isinstance(declared, list):
+            err(f"gig {gid}: declares no tiers (use tiers: [] for a gig no role resume shows)")
         for t in gt:
             if t not in tiers:
                 err(f"gig {gid}: unknown tier {t!r}")
@@ -239,7 +244,8 @@ def main() -> int:
         # blurbs: object keyed by tier, one per declared tier
         b = g.get("blurbs")
         if b is None:
-            warn(f"gig {gid}: no blurbs, but declares {len(gt)} tier(s)")
+            if not hidden:
+                warn(f"gig {gid}: no blurbs, but declares {len(gt)} tier(s)")
         elif not isinstance(b, dict):
             err(f"gig {gid}: blurbs is {type(b).__name__}, must be an object keyed by tier")
         else:
@@ -262,7 +268,9 @@ def main() -> int:
         for r in set(resp) & set(acc):
             warn(f"gig {gid}: a responsibility duplicates an accomplishment verbatim — {r[:60]!r}")
 
-        # volume
+        # volume; a hidden gig renders nowhere, so it has no targets to miss
+        if hidden:
+            continue
         cls = engagement_class(months(g.get("startDate"), g.get("endDate")))
         for field, floor in TARGETS[cls].items():
             have = len(g.get(field) or [])

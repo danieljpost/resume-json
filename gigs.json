@@ -1410,6 +1410,12 @@
     "relevance": 7,
     "hasRecommendations": true,
     "title": "Software Engineer",
+    "tiers": [
+      "Back End",
+      "Front End",
+      "Data",
+      "Software Engineer"
+    ],
     "gigType": "contract",
     "location": "Saint Paul",
     "companyId": "1a84c2ca-c566-55f4-9a61-506d6b5b683b",
@@ -1515,6 +1521,7 @@
     "_id": "fedexPkgHandler",
     "relevance": 1,
     "title": "Package Handler",
+    "tiers": [],
     "gigType": "employee",
     "location": "Greater Twin Cities Area",
     "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1531,6 +1538,7 @@
     "_id": "fedexPkgHandler2",
     "relevance": 1,
     "title": "Package Handler",
+    "tiers": [],
     "gigType": "employee",
     "location": "Greater Twin Cities Area",
     "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1673,6 +1681,10 @@
     "_id": "starkey",
     "relevance": 4,
     "title": "Wordpress Developer",
+    "tiers": [
+      "Front End",
+      "User Interface"
+    ],
     "gigType": "contract",
     "location": "Greater Twin Cities Area",
     "companyId": "60d94438-172f-575c-94d3-25da931f6448",
