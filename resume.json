@@ -633,6 +633,10 @@
         {
           "skillName": "mvc",
           "relevance": 10
+        },
+        {
+          "skillName": "ci/cd",
+          "relevance": 3
         }
       ]
     },
