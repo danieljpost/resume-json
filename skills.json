@@ -3000,6 +3000,8 @@
       "Software Engineer",
       "Administrator"
     ],
+    "relevance": 3,
+    "expertise": 3,
     "url": "https://en.wikipedia.org/wiki/Containerization_(computing)"
   },
   {
@@ -3016,6 +3018,8 @@
       "DevOps",
       "Team Lead"
     ],
+    "relevance": 8,
+    "expertise": 8,
     "url": "https://en.wikipedia.org/wiki/Version_control"
   },
   {
@@ -3030,6 +3034,8 @@
       "DevOps",
       "Software Engineer"
     ],
+    "relevance": 4,
+    "expertise": 5,
     "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
   },
   {
@@ -3044,6 +3050,8 @@
       "Back End",
       "DevOps"
     ],
+    "relevance": 3,
+    "expertise": 5,
     "url": "https://en.wikipedia.org/wiki/Test_automation"
   },
   {
@@ -3057,6 +3065,8 @@
       "Administrator",
       "DevOps"
     ],
+    "relevance": 1,
+    "expertise": 4,
     "url": "https://en.wikipedia.org/wiki/Backup"
   },
   {
@@ -3071,6 +3081,8 @@
       "Software Engineer",
       "Administrator"
     ],
+    "relevance": 2,
+    "expertise": 2,
     "url": "https://en.wikipedia.org/wiki/Identity_and_access_management"
   },
   {
@@ -3084,6 +3096,8 @@
       "Administrator",
       "DevOps"
     ],
+    "relevance": 2,
+    "expertise": 2,
     "url": "https://en.wikipedia.org/wiki/Virtualization"
   },
   {
@@ -3098,6 +3112,8 @@
       "Software Engineer",
       "Administrator"
     ],
+    "relevance": 4,
+    "expertise": 4,
     "url": "https://en.wikipedia.org/wiki/Encryption"
   },
   {
@@ -3113,6 +3129,8 @@
       "Administrator",
       "Team Lead"
     ],
+    "relevance": 4,
+    "expertise": 4,
     "url": "https://en.wikipedia.org/wiki/Regulatory_compliance"
   },
   {
@@ -3128,6 +3146,8 @@
       "Administrator",
       "Back End"
     ],
+    "relevance": 4,
+    "expertise": 4,
     "url": "https://en.wikipedia.org/wiki/Observability_(software)"
   },
   {
@@ -3142,6 +3162,8 @@
       "Administrator",
       "Back End"
     ],
+    "relevance": 3,
+    "expertise": 3,
     "url": "https://en.wikipedia.org/wiki/Infrastructure_as_code"
   },
   {
@@ -3156,6 +3178,8 @@
       "Consulting",
       "Business"
     ],
+    "relevance": 8,
+    "expertise": 8,
     "url": "https://en.wikipedia.org/wiki/Agile_software_development"
   },
   {
@@ -3170,6 +3194,8 @@
       "Consulting",
       "Business"
     ],
+    "relevance": 8,
+    "expertise": 8,
     "url": "https://en.wikipedia.org/wiki/Project_management"
   },
   {
@@ -3186,6 +3212,8 @@
       "DevOps",
       "Administrator"
     ],
+    "relevance": 3,
+    "expertise": 2,
     "url": "https://developer.hashicorp.com/terraform"
   }
 ]
