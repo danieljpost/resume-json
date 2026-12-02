@@ -20,6 +20,9 @@ import sys
 import uuid
 from datetime import date
 
+sys.dont_write_bytecode = True  # importing assemble must not leave __pycache__ behind
+import assemble  # noqa: E402
+
 NS = uuid.UUID("2d21c062-ad99-5909-a8f9-ca62f3f2901c")  # uuid5(NS_DNS, danieljpost.pro)
 INDENT = 2  # what bare `jq .` emits
 
@@ -148,14 +151,18 @@ def main() -> int:
     categories = set(section(files.get("skillCategories.json", {}), "skillCategories"))
 
     # --- split files must agree with the monolith -------------------------
-    for fn, key in (("gigs.json", "gigs"), ("skills.json", "skills"),
-                    ("companies.json", "companies"),
-                    ("recommendations.json", "recommendations"),
-                    ("tiers.json", "tiers"), ("gigTypes.json", "gigTypes"),
-                    ("skillCategories.json", "skillCategories"), ("me.json", "me")):
-        if fn in files and key in resume:
-            if section(files[fn], key) != resume[key]:
-                err(f"{fn} disagrees with resume.json[{key!r}]")
+    # resume.json is built by assemble.py; any difference means it is stale.
+    try:
+        built = assemble.assemble(".", resume)
+    except (OSError, KeyError, ValueError) as e:
+        err(f"assemble.py cannot build resume.json: {e}")
+    else:
+        for key, fn in assemble.LAYOUT:
+            if key != "updated" and built[key] != resume.get(key):
+                err(f"{fn} disagrees with resume.json[{key!r}] (run ./assemble.py)")
+        extra = set(resume) - set(built)
+        if extra:
+            err(f"resume.json has keys no split file supplies: {sorted(extra)}")
 
     # --- identity ---------------------------------------------------------
     check_ids(skills, "skills.json", "sname", hard=True)

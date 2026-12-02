@@ -3,8 +3,8 @@
 1) [X] Split Gigs out into gigs.json
 1) [X] Split Companies out into companies.json
 1) [X] Split Skills out into skills.json
-1) [ ] and so forth — `versions` and `intros` still have no split file
-1) [ ] When I want to update those sections, update the small file, commit the changes, then update the main resume.json file — not yet the actual practice; as of 2026-08-12 the split files were regenerated *from* resume.json
+1) [X] and so forth — `versions.json`, `intros.json`, and `meta.json` (`$id`, `title`, `branch`, `tag`) as of 2026-12-02. Every top-level key of resume.json now comes from a split file except `updated`
+1) [X] When I want to update those sections, update the small file, commit the changes, then update the main resume.json file — `./assemble.py` as of 2026-12-02 builds resume.json from the split files and sets `updated` only when something else changed; `./assemble.py --check` and `./validate.py` both fail when resume.json is stale. Never edit resume.json by hand
 1) [ ] locate who recruited me for each of the last like 15 years worth of gigs, link them in LinkedIn
 1) [ ] write a script or 7 to reduce the canonicals .json file into standard formats like https://jsonresume.org/schema, based on query e.g. jobtype=devops & verbosity=2. Probably just fucking brute-force the generation as a CI/CD step
 1) [ ] publish schemas at https://eatthebillionaires.pro/schema/resume.schema.json et al.
