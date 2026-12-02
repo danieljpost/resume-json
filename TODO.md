@@ -47,10 +47,32 @@ before 2026-08-18, where the lone responsibility duplicated accomplishments[0] v
 10 = the gig was built in it, 8–9 = daily, 5–7 = substantial, 2–4 = touched lightly.
 `skillName` must resolve to an `sname` in skills.json.
 
+`technologies` covers every skill kind, practices as well as tools.
+
 **`blurbs` — the same gig retold per role.** A `{tier: prose}` object, one entry per
 declared tier, each retelling the engagement from that role's angle so a reader who
 selected "DevOps" gets the DevOps story. Denser than an accomplishment; at most 600 characters, with no minimum: a gig with
 less to say gets a shorter blurb, never filler. The only narrative field.
+
+#### Skill kinds
+
+Every record in skills.json carries a `kind`, which says what sort of thing it is.
+`category` is a separate axis: it says what topic the thing belongs to.
+
+| `kind` | Meaning | Example |
+|---|---|---|
+| `language` | programming, query, or markup language | `php` |
+| `framework` | framework or library that code is built on | `react` |
+| `tool` | product that is installed or used | `argocd` |
+| `platform` | operating system, runtime, or hosted service | `aws` |
+| `protocol` | protocol, standard, or regulation | `oauth` |
+| `practice` | something I do | `ci/cd` |
+| `concept` | pattern, technique, or idea applied | `microservices` |
+| `soft-skill` | soft skill or work attribute | `training` |
+
+`supports` is an optional list of snames naming the practices or concepts a record
+serves, e.g. `argocd` supports `ci/cd` and `gitops`. A link says what the tool is for;
+it does not claim that every gig using the tool did the practice.
 
 #### Volume, scaled to the engagement
 
@@ -69,6 +91,8 @@ renders empty for anyone who selected that role.
 2. `set(blurbs) ⊆ set(tiers)`. **Clean as of 2026-08-18.**
 3. Every gig declares at least one tier. **Violated** by ezXchanges, starkey,
    fedexPkgHandler, fedexPkgHandler2.
+4. Every skill has a valid `kind`, and every `supports` entry resolves to a skill of
+   kind `practice` or `concept`.
 
 Goal state promotes #2 to equality: `set(blurbs) == set(tiers)`.
 

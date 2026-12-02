@@ -5,6 +5,7 @@
     "name": "Twilio",
     "description": "a cloud communications service which provides programmable communication tools for making and receiving phone calls, sending and receiving text messages, and performing other communication functions",
     "category": "Operating Systems",
+    "kind": "platform",
     "tiers": [
       "Administrator",
       "Business",
@@ -21,6 +22,7 @@
     "name": "Windows XP",
     "description": "an operating system from Microsoft",
     "category": "Operating Systems",
+    "kind": "platform",
     "tiers": [
       "Administrator",
       "Business",
@@ -37,6 +39,7 @@
     "name": "Magento, now Adobe Commerce",
     "description": "a flexible and scalable commerce platform that lets you create uniquely personalized B2B and B2C experiences",
     "category": "Frameworks",
+    "kind": "platform",
     "tiers": [
       "Back End",
       "Front End",
@@ -56,6 +59,7 @@
     "name": "Windows 10",
     "description": "an operating system from Microsoft",
     "category": "Operating Systems",
+    "kind": "platform",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -73,6 +77,7 @@
     "name": "GNU/Linux",
     "description": "The Operating System of the Internet",
     "category": "Operating Systems",
+    "kind": "platform",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -92,6 +97,7 @@
     "name": "Mac OS",
     "description": "the operating system of choice for Web Nerds",
     "category": "Operating Systems",
+    "kind": "platform",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -114,6 +120,7 @@
     "sname": "docker",
     "name": "Docker",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -133,6 +140,7 @@
     "name": "Docker-compose",
     "description": "a container tool",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -149,6 +157,7 @@
     "_id": "1489ee24-6ff3-5430-a407-ac1a74185239",
     "description": "Vagrant is a tool for building and managing virtual machine environments in a single workflow.",
     "category": "System Tools",
+    "kind": "tool",
     "sname": "vagrant",
     "name": "Vagrant",
     "tiers": [
@@ -170,6 +179,7 @@
     "name": "ngrok",
     "description": "ngrok exposes local servers behind NATs and firewalls to the public internet over secure tunnels",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -188,6 +198,7 @@
     "name": "Grunt",
     "description": "The JavaScript Task Runner",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -207,6 +218,7 @@
     "name": "VirtualBox",
     "description": "VirtualBox is a powerful virtualization product for enterprise",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Software Engineer",
@@ -224,6 +236,7 @@
     "name": "MySQL",
     "description": "MySQL is the world's most popular open source database",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -245,6 +258,7 @@
     "name": "Object Relational Mapping",
     "description": "A programming technique for converting data between incompatible type systems using object-oriented programming languages.",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -266,6 +280,7 @@
     "name": "Memcache",
     "description": "memcached is a high-performance, distributed memory object caching system, generic in nature, but originally intended for use in speeding up dynamic web applications by alleviating database load",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -287,6 +302,7 @@
     "name": "Redis",
     "description": "Redis is an in-memory data structure store, used as a database, cache, and message broker",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -308,6 +324,7 @@
     "name": "MongoDB",
     "description": "MongoDB is a general purpose, document-based, distributed database built for modern application developers and for the cloud era",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -328,6 +345,7 @@
     "name": "XML",
     "description": "XML is a markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable.",
     "category": "Data",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -348,6 +366,7 @@
     "name": "REST",
     "description": "REST is a de-facto standard for a software architecture for interactive applications that typically use multiple Web services.",
     "category": "Data",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -366,6 +385,7 @@
     "name": "PostgreSQL",
     "description": "PostgreSQL is a powerful, open source object-relational database system with a strong reputation for reliability, feature robustness, and performance",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Data",
       "DevOps",
@@ -385,6 +405,7 @@
     "name": "Microsoft SQL Server",
     "description": "A relational database management system developed by Microsoft.",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -403,6 +424,7 @@
     "name": "node",
     "description": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
     "category": "Servers",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -424,6 +446,7 @@
     "name": "Apache HTTPD",
     "description": "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems",
     "category": "Servers",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -443,6 +466,7 @@
     "name": "Apache HTTPD",
     "description": "lighttpd (pronounced /lighty/) is a secure, fast, compliant, and very flexible web server that has been optimized for high-performance environments. lighttpd uses memory and CPU efficiently and has lower resource use than other popular web servers. Its advanced feature-set (FastCGI, CGI, Auth, Output-Compression, URL-Rewriting and much more) make lighttpd the perfect web server for all systems, small and large.",
     "category": "Servers",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -462,6 +486,7 @@
     "name": "nginx",
     "description": "NGINX is a web server which can also be used as a reverse proxy, load balancer, mail proxy and HTTP cache",
     "category": "Servers",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -480,6 +505,7 @@
     "name": "S3",
     "description": "Amazon S3 is an object storage service that offers industry-leading scalability, data availability, security, and performance",
     "category": "Cloud Technologies",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -501,6 +527,7 @@
     "name": "Google Cloud",
     "description": "Google Cloud Platform is a suite of cloud computing services that runs on the same infrastructure that Google uses internally for its end-user product",
     "category": "Cloud Technologies",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -522,6 +549,7 @@
     "name": "CloudFront",
     "description": "Amazon CloudFront is a fast content delivery network service that securely delivers data, videos, applications, and APIs to customers globally with low latency, high transfer speeds, all within a developer-friendly environment",
     "category": "Cloud Technologies",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -543,6 +571,7 @@
     "name": "PHP",
     "description": "PHP is a popular general-purpose scripting language that is especially suited to web development",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -564,6 +593,7 @@
     "name": "jQuery",
     "description": "jQuery is a fast, small, and feature-rich JavaScript library",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -580,6 +610,7 @@
     "name": "Angular IO",
     "description": "Angular IO. The modern web developer's platform",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -608,7 +639,8 @@
     "relevance": 6,
     "expertise": 7,
     "url": "https://www.atlassian.com/software/jira",
-    "category": "Project Management"
+    "category": "Project Management",
+    "kind": "tool"
   },
   {
     "_id": "002810b9-b52d-5773-b2e8-db621af6c4de",
@@ -623,13 +655,15 @@
     "relevance": 3,
     "expertise": 7,
     "url": "https://www.atlassian.com/software/jira/guides/jql/overview",
-    "category": "Data"
+    "category": "Data",
+    "kind": "language"
   },
   {
     "_id": "a7ef3580-44f4-5089-a81d-43de9c4d821e",
     "sname": "zoom",
     "name": "Zoom",
     "category": "Remote Working Tools",
+    "kind": "tool",
     "description": "Zoom is a videotelephony software program",
     "tiers": [
       "DevOps",
@@ -651,6 +685,7 @@
     "sname": "bitvise",
     "name": "Bitvise",
     "category": "System Tools",
+    "kind": "tool",
     "description": "SSH Client",
     "tiers": [
       "DevOps",
@@ -669,6 +704,7 @@
     "name": "Slack",
     "description": "Slack is a proprietary business communication platform",
     "category": "Remote Working Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -691,6 +727,7 @@
     "name": "JavaScript",
     "description": "JavaScript is a lightweight interpreted or JIT-compiled programming language with first-class functions",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -712,6 +749,7 @@
     "name": "HTML",
     "description": "HTML is the World Wide Web's core markup language",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -727,6 +765,7 @@
     "sname": "css",
     "name": "CSS",
     "category": "Programming Languages",
+    "kind": "language",
     "description": "CSS is a language for describing the rendering of structured documents on screen, on paper, etc",
     "tiers": [
       "Front End",
@@ -743,6 +782,7 @@
     "sname": "a11y",
     "name": "Accessibility",
     "category": "Methodologies",
+    "kind": "practice",
     "description": "When websites and web tools are properly designed and coded, people with disabilities can use them. However, currently many sites and tools are developed with accessibility barriers that make them difficult or impossible for some people to use.",
     "tiers": [
       "Front End",
@@ -759,6 +799,7 @@
     "sname": "responsive",
     "name": "Responsive Design",
     "category": "Methodologies",
+    "kind": "practice",
     "description": "Responsive design is the practice of designing a website so it looks and works properly on a range of different devices — particularly mobile phones and tablets as well as desktops and laptops.",
     "tiers": [
       "Front End",
@@ -776,6 +817,7 @@
     "name": "Bourne Again SHell",
     "description": "Bash is an sh-compatible shell that offers functional improvements over sh for both programming and interactive use. In addition, most sh scripts can be run by Bash without modification",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -794,6 +836,7 @@
     "name": "Vue.js",
     "description": "Vue is a progressive framework for building user interfaces; Vue is designed from the ground up to be incrementally adoptable. ",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "DevOps",
       "Back End",
@@ -812,6 +855,7 @@
     "name": "React",
     "description": "A JavaScript library for building user interfaces",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "DevOps",
       "Back End",
@@ -833,6 +877,7 @@
     "name": "MVC",
     "description": "Model–View–Controller is an architectural pattern commonly used for developing user interfaces that divides an application into three interconnected parts",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "Back End",
       "Front End",
@@ -850,6 +895,7 @@
     "name": "async/await",
     "description": "The async function declaration defines an asynchronous function, which returns an AsyncFunction object. An asynchronous function is a function which operates asynchronously via the event loop, using an implicit Promise to return its result. But the syntax and structure of your code using async functions is much more like using standard synchronous functions.",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "DevOps",
       "Back End",
@@ -868,6 +914,7 @@
     "name": "Zend Framework 2",
     "description": "Zend Framework is a collection of professional PHP packages; It can be used to develop web applications and services using PHP 5.6+, and provides object-oriented code using a broad spectrum of language features",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "DevOps",
       "Back End",
@@ -889,6 +936,7 @@
     "name": "Yii 2",
     "description": "Yii is a fast, secure, and efficient PHP framework",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Administrator",
       "Back End",
@@ -909,6 +957,7 @@
     "name": "CodeIgniter",
     "description": "CodeIgniter is a PHP framework with a small footprint, built for developers who need a simple and elegant toolkit to create full-featured web applications",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Administrator",
       "Back End",
@@ -929,6 +978,7 @@
     "name": "Symfony",
     "description": "Symfony is a set of reusable PHP components and a PHP framework to build web applications, APIs, microservices and web services.",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Administrator",
       "Back End",
@@ -949,6 +999,7 @@
     "name": "Kohana",
     "description": "Deprecated PHP Framework",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Administrator",
       "Back End",
@@ -969,6 +1020,7 @@
     "name": "PHPStorm",
     "description": "A perfect IDE for working with Symfony, Laravel, Laminas, CakePHP, Yii, and other frameworks.",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -990,6 +1042,7 @@
     "name": "Visual Studio Code",
     "description": "A code editor redefined and optimized for building and debugging modern web and cloud application.",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1011,6 +1064,7 @@
     "name": "git",
     "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -1032,6 +1086,7 @@
     "name": "Eclipse IDE",
     "description": "An IDE of some note.",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1053,6 +1108,7 @@
     "name": "Xdebug",
     "description": "Xdebug is an extension for PHP to assist with debugging and development",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -1072,6 +1128,7 @@
     "name": "Chrome Developer Tools",
     "description": "we're getting somewhere",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "Back End",
       "Front End",
@@ -1090,6 +1147,7 @@
     "name": "Firefox Developer Edition",
     "description": "A version of Firefox that's tailored for web developerse",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "Back End",
       "Front End",
@@ -1107,6 +1165,10 @@
     "name": "JMeter",
     "description": "The Apache JMeter™ application is open source software, a 100% pure Java application designed to load test functional behavior and measure performance. It was originally designed for testing Web Applications but has since expanded to other test functions.",
     "category": "Performance Tools",
+    "kind": "tool",
+    "supports": [
+      "load testing"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1125,6 +1187,10 @@
     "name": "Siege",
     "description": "Siege is an open source regression test and benchmark utility. It can stress test a single URL with a user defined number of simulated users, or it can read many URLs into memory and stress them simultaneously.",
     "category": "Performance Tools",
+    "kind": "tool",
+    "supports": [
+      "load testing"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1143,6 +1209,7 @@
     "name": "Sentry.io",
     "description": "Sentry is an open-source error tracking tool that helps you monitor and fix crashes in real time",
     "category": "Performance Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -1165,6 +1232,7 @@
     "name": "New Relic",
     "description": "Monitoring tool",
     "category": "Performance Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -1184,6 +1252,10 @@
     "name": "Bamboo",
     "description": "Bamboo is a tool for continuous integration, deployment, and delivery",
     "category": "Deployment Tools",
+    "kind": "tool",
+    "supports": [
+      "ci/cd"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1202,6 +1274,10 @@
     "name": "CodeShip",
     "description": "Deployment tool",
     "category": "Deployment Tools",
+    "kind": "tool",
+    "supports": [
+      "ci/cd"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1220,6 +1296,7 @@
     "name": "Composer",
     "description": "Composer is a tool for dependency management in PHP",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "Back End",
@@ -1238,6 +1315,7 @@
     "name": "npm",
     "description": "Deployment tool",
     "category": "Deployment Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1259,6 +1337,7 @@
     "name": "nvm",
     "description": "node versioning tool",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1278,6 +1357,7 @@
     "name": "TypeScript",
     "description": "TypeScript is a typed superset of JavaScript that compiles to plain JavaScript",
     "category": "Development Tools",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1299,6 +1379,7 @@
     "name": "CoffeeScript",
     "description": "CoffeeScript is a little language that compiles into JavaScript",
     "category": "Development Tools",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1320,6 +1401,7 @@
     "name": "Varnish",
     "description": "Varnish is an HTTP accelerator designed for content-heavy dynamic web sites as well as APIs",
     "category": "Performance Tools",
+    "kind": "tool",
     "tiers": [
       "Administrator",
       "DevOps",
@@ -1338,6 +1420,7 @@
     "name": "Babel",
     "description": "JavaScript Transpiler",
     "category": "Development Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1356,6 +1439,7 @@
     "name": "Training",
     "description": "Train others to use tools or methods I know",
     "category": "Development Tools",
+    "kind": "soft-skill",
     "tiers": [
       "Software Engineer",
       "Business",
@@ -1372,6 +1456,7 @@
     "name": "Remote Work",
     "description": "Working from home so I can care for my loved ones",
     "category": "Remote Working Tools",
+    "kind": "soft-skill",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1393,6 +1478,7 @@
     "name": "Rust",
     "description": "A systems programming language focused on safety, speed, and concurrency, with memory safety guaranteed at compile time without a garbage collector",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1410,6 +1496,7 @@
     "name": "Python",
     "description": "A high-level general-purpose programming language widely used for scripting, data processing, and automation",
     "category": "Programming Languages",
+    "kind": "language",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1426,6 +1513,7 @@
     "name": "WebAssembly",
     "description": "A binary instruction format for a stack-based virtual machine, designed as a portable compilation target for programming languages",
     "category": "Programming Languages",
+    "kind": "platform",
     "tiers": [
       "Back End",
       "Front End",
@@ -1441,6 +1529,7 @@
     "name": "SQL",
     "description": "The standard query language for relational databases, used to define, manipulate, and retrieve structured data",
     "category": "Data",
+    "kind": "language",
     "tiers": [
       "Data",
       "Back End",
@@ -1456,6 +1545,7 @@
     "name": "SQLite",
     "description": "A small, fast, self-contained, high-reliability, full-featured SQL database engine embedded directly into the application",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Data",
       "Back End",
@@ -1471,6 +1561,7 @@
     "name": "Data Modeling",
     "description": "The practice of defining the structure, relationships, and constraints of data so that it accurately represents the domain it describes",
     "category": "Data",
+    "kind": "practice",
     "tiers": [
       "Data",
       "Back End",
@@ -1487,6 +1578,7 @@
     "name": "ETL",
     "description": "Extract, Transform, Load; the process of pulling data from source systems, reshaping it, and loading it into a destination store",
     "category": "Data",
+    "kind": "practice",
     "tiers": [
       "Data",
       "Back End",
@@ -1502,6 +1594,7 @@
     "name": "Full-Text Search",
     "description": "Techniques for indexing and querying natural-language text so documents can be retrieved by the words they contain rather than by exact key",
     "category": "Data",
+    "kind": "concept",
     "tiers": [
       "Data",
       "Back End",
@@ -1517,6 +1610,7 @@
     "name": "Embeddings",
     "description": "Dense vector representations of text or other content that place semantically similar items near one another in a high-dimensional space",
     "category": "AI",
+    "kind": "concept",
     "tiers": [
       "Data",
       "Back End",
@@ -1532,6 +1626,7 @@
     "name": "Vector Search",
     "description": "Retrieval of records by nearest-neighbour similarity over embedding vectors rather than by exact or keyword match",
     "category": "AI",
+    "kind": "concept",
     "tiers": [
       "Data",
       "Back End",
@@ -1547,6 +1642,7 @@
     "name": "WebSocket",
     "description": "A protocol providing full-duplex communication over a single long-lived TCP connection, used for real-time client/server messaging",
     "category": "Data",
+    "kind": "protocol",
     "tiers": [
       "Back End",
       "Front End",
@@ -1562,6 +1658,7 @@
     "name": "OpenID Connect",
     "description": "An identity layer built on top of OAuth 2.0 that lets clients verify a user's identity and obtain basic profile information",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1578,6 +1675,7 @@
     "name": "JSON Web Tokens",
     "description": "A compact, URL-safe means of representing claims between two parties, commonly used to carry authentication and authorization state",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1593,6 +1691,7 @@
     "name": "Generative AI",
     "description": "Systems that produce new text, code, images, or other content from learned statistical models rather than retrieving stored results",
     "category": "AI",
+    "kind": "concept",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1610,6 +1709,7 @@
     "name": "Large Language Models",
     "description": "Neural models trained on very large text corpora that generate and transform natural language, and increasingly code",
     "category": "AI",
+    "kind": "concept",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1627,6 +1727,7 @@
     "name": "Retrieval Augmented Generation",
     "description": "An architecture that grounds a language model's output in documents fetched at query time, reducing reliance on parametric memory",
     "category": "AI",
+    "kind": "concept",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1644,6 +1745,7 @@
     "name": "Prompt Engineering",
     "description": "The practice of structuring instructions and context so a language model produces reliable, repeatable output",
     "category": "AI",
+    "kind": "practice",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1660,6 +1762,7 @@
     "name": "Model Evaluation",
     "description": "Systematic measurement of model output quality against defined criteria, so that changes can be shown to improve rather than merely alter results",
     "category": "AI",
+    "kind": "practice",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1676,6 +1779,7 @@
     "name": "Local Model Inference",
     "description": "Running language models on self-hosted hardware rather than a third-party API, for cost, latency, or data-custody reasons",
     "category": "AI",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1692,6 +1796,10 @@
     "name": "Ollama",
     "description": "A tool for packaging, serving, and running large language models locally",
     "category": "AI",
+    "kind": "tool",
+    "supports": [
+      "local model inference"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1708,6 +1816,7 @@
     "name": "AI Governance",
     "description": "The policies and controls determining how AI systems may be used, what data they may touch, and who is accountable for their output",
     "category": "AI",
+    "kind": "practice",
     "tiers": [
       "Business",
       "Consulting",
@@ -1724,6 +1833,7 @@
     "name": "Systems Design",
     "description": "Defining the architecture, components, interfaces, and data flows of a system to satisfy its functional and operational requirements",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1741,6 +1851,7 @@
     "name": "Software Design Patterns",
     "description": "General, reusable solutions to commonly occurring problems in software design",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1758,6 +1869,7 @@
     "name": "Technical Design Documentation",
     "description": "Written specifications that record architectural decisions and their rationale so that other engineers can implement and maintain the system",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1774,6 +1886,7 @@
     "name": "Root Cause Analysis",
     "description": "A structured approach to identifying the underlying cause of a fault rather than its symptoms, so the fix prevents recurrence",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Software Engineer",
       "Consulting",
@@ -1791,6 +1904,7 @@
     "name": "Microservices",
     "description": "An architectural style structuring an application as a collection of independently deployable services communicating over a network",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1808,6 +1922,7 @@
     "name": "actix-web",
     "description": "A powerful, pragmatic, and extremely fast web framework for Rust",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -1823,6 +1938,7 @@
     "name": "Kubernetes",
     "description": "An open-source system for automating deployment, scaling, and management of containerized applications",
     "category": "Cloud Technologies",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1839,6 +1955,11 @@
     "name": "Argo CD",
     "description": "A declarative, GitOps continuous delivery tool for Kubernetes",
     "category": "Deployment Tools",
+    "kind": "tool",
+    "supports": [
+      "ci/cd",
+      "gitops"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -1855,6 +1976,7 @@
     "name": "GitOps",
     "description": "An operational model in which the desired state of infrastructure is declared in version control and reconciled automatically",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1871,6 +1993,7 @@
     "name": "CI/CD",
     "description": "Continuous Integration and Continuous Delivery; automated building, testing, and release of software on every change",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1887,6 +2010,7 @@
     "name": "Load Testing",
     "description": "Measuring how a system behaves under expected and peak demand, to find limits before users do",
     "category": "Performance Tools",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1903,6 +2027,7 @@
     "name": "Supply Chain Security",
     "description": "Controls over the provenance and integrity of third-party dependencies and build artifacts consumed by a project",
     "category": "Security",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -1920,6 +2045,7 @@
     "name": "CakePHP",
     "description": "A rapid development framework for PHP providing an extensible architecture for building, maintaining, and deploying applications",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Back End",
       "Front End",
@@ -1937,6 +2063,7 @@
     "name": "Drupal",
     "description": "An open-source content management framework written in PHP, used for everything from personal blogs to enterprise sites",
     "category": "Frameworks",
+    "kind": "platform",
     "tiers": [
       "Back End",
       "Front End",
@@ -1954,6 +2081,7 @@
     "name": "WordPress",
     "description": "An open-source content management system written in PHP, powering a large share of the public web",
     "category": "Frameworks",
+    "kind": "platform",
     "tiers": [
       "Back End",
       "Front End",
@@ -1971,6 +2099,7 @@
     "name": "Twig",
     "description": "A flexible, fast, and secure template engine for PHP, and the default templating layer for Symfony",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Back End",
       "Front End",
@@ -1988,6 +2117,7 @@
     "name": "AngularJS",
     "description": "The original 1.x AngularJS framework for building dynamic single-page web applications; superseded by Angular",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -2004,6 +2134,7 @@
     "name": "Bootstrap",
     "description": "A front-end toolkit of prebuilt CSS and JavaScript components for building responsive, mobile-first sites",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -2020,6 +2151,7 @@
     "name": "gulp.js",
     "description": "A JavaScript-based toolkit for automating repetitive build tasks such as compilation, minification, and asset pipelines",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Front End",
@@ -2036,6 +2168,7 @@
     "name": "API Development",
     "description": "Designing and building application programming interfaces so that systems can exchange data over well-defined contracts",
     "category": "Data",
+    "kind": "concept",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2053,6 +2186,7 @@
     "name": "OAuth 2.0",
     "description": "An authorization framework letting an application obtain limited access to a user's account on another service without handling their credentials",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2069,6 +2203,7 @@
     "name": "Internationalization",
     "description": "Designing software so it can be adapted to different languages, regions, and locales without engineering changes to the codebase",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -2087,6 +2222,7 @@
     "name": "Wireframing",
     "description": "Producing low-fidelity structural layouts that establish content hierarchy and behaviour before visual design begins",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Front End",
       "User Experience",
@@ -2103,6 +2239,7 @@
     "name": "Grid Design",
     "description": "Laying out interfaces on a modular grid so that spacing, alignment, and proportion stay consistent across breakpoints",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "Front End",
       "User Experience",
@@ -2118,6 +2255,7 @@
     "name": "User Interface Design",
     "description": "Designing the controls, layout, and visual language through which a user operates a system",
     "category": "Methodologies",
+    "kind": "concept",
     "tiers": [
       "Front End",
       "User Experience",
@@ -2134,6 +2272,7 @@
     "name": "Basecamp",
     "description": "A web-based project management and team collaboration tool organizing work into projects, message boards, and to-do lists",
     "category": "Project Management",
+    "kind": "tool",
     "tiers": [
       "Business",
       "Consulting",
@@ -2149,6 +2288,7 @@
     "name": "FreshBooks",
     "description": "A cloud accounting and invoicing service used by small businesses to track time, bill clients, and manage expenses",
     "category": "Project Management",
+    "kind": "tool",
     "tiers": [
       "Business",
       "Consulting"
@@ -2163,6 +2303,10 @@
     "name": "Beanstalk",
     "description": "A hosted version control and deployment service providing repository hosting with built-in deployment to servers",
     "category": "Deployment Tools",
+    "kind": "tool",
+    "supports": [
+      "ci/cd"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -2178,6 +2322,7 @@
     "name": "Next.js",
     "description": "A React framework providing server-side rendering, routing, and build tooling for production web applications",
     "category": "Frameworks",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -2195,6 +2340,7 @@
     "name": "Tailwind CSS",
     "description": "A utility-first CSS framework for composing designs directly in markup without writing custom stylesheets",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Front End",
       "Software Engineer",
@@ -2211,6 +2357,7 @@
     "name": "Drizzle ORM",
     "description": "A TypeScript ORM offering type-safe SQL query building and schema migrations",
     "category": "Libraries",
+    "kind": "framework",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2226,6 +2373,7 @@
     "name": "Discord API",
     "description": "The Discord developer platform used to build bots and deliver automated notifications into team channels",
     "category": "Libraries",
+    "kind": "platform",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2241,6 +2389,10 @@
     "name": "GitHub Actions",
     "description": "GitHub's built-in automation platform for running build, test, and deployment workflows in response to repository events",
     "category": "Deployment Tools",
+    "kind": "tool",
+    "supports": [
+      "ci/cd"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -2257,6 +2409,7 @@
     "name": "Helm",
     "description": "A package manager for Kubernetes that templates and versions application manifests as installable charts",
     "category": "Deployment Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2273,6 +2426,7 @@
     "name": "Amazon Web Services",
     "description": "Amazon's cloud platform providing compute, storage, networking, and managed services",
     "category": "Cloud Technologies",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2290,6 +2444,7 @@
     "name": "Amazon EKS",
     "description": "AWS Elastic Kubernetes Service, a managed control plane for running Kubernetes clusters",
     "category": "Cloud Technologies",
+    "kind": "platform",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2306,6 +2461,7 @@
     "name": "S3 Object Lock",
     "description": "An S3 feature enforcing write-once-read-many retention so stored objects cannot be altered or deleted for a defined period",
     "category": "Cloud Technologies",
+    "kind": "concept",
     "tiers": [
       "DevOps",
       "Administrator",
@@ -2321,6 +2477,10 @@
     "name": "Trivy",
     "description": "An open-source vulnerability and misconfiguration scanner for container images, filesystems, and repositories",
     "category": "Security",
+    "kind": "tool",
+    "supports": [
+      "supply chain security"
+    ],
     "tiers": [
       "DevOps",
       "Back End",
@@ -2338,6 +2498,7 @@
     "name": "cert-manager",
     "description": "A Kubernetes controller that automates issuance and renewal of TLS certificates",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Administrator",
@@ -2353,6 +2514,7 @@
     "name": "Distroless Images",
     "description": "Container base images containing only the application and its runtime dependencies, reducing attack surface and image size",
     "category": "Security",
+    "kind": "concept",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2370,6 +2532,7 @@
     "name": "rclone",
     "description": "A command-line program for synchronising files and directories across cloud storage providers",
     "category": "System Tools",
+    "kind": "tool",
     "tiers": [
       "DevOps",
       "Administrator"
@@ -2384,6 +2547,7 @@
     "name": "WAL-G",
     "description": "An archival and restoration tool for PostgreSQL performing continuous write-ahead-log shipping and point-in-time recovery",
     "category": "Data",
+    "kind": "tool",
     "tiers": [
       "Data",
       "DevOps",
@@ -2400,6 +2564,7 @@
     "name": "UUIDv7",
     "description": "A time-ordered UUID version whose leading bits encode a timestamp, giving sortable identifiers with better index locality than UUIDv4",
     "category": "Data",
+    "kind": "protocol",
     "tiers": [
       "Data",
       "Back End",
@@ -2415,6 +2580,7 @@
     "name": "Rate Limiting",
     "description": "Constraining how frequently a client may call a service, to protect capacity and blunt abuse",
     "category": "Design Patterns",
+    "kind": "practice",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2431,6 +2597,7 @@
     "name": "Multi-Tenant Architecture",
     "description": "Serving multiple isolated customers from one application instance while keeping their data and configuration separate",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "Back End",
       "Software Engineer",
@@ -2448,6 +2615,7 @@
     "name": "Branded Types",
     "description": "A TypeScript technique attaching a phantom tag to a primitive so structurally identical values cannot be used interchangeably",
     "category": "Design Patterns",
+    "kind": "concept",
     "tiers": [
       "Back End",
       "Front End",
@@ -2463,6 +2631,7 @@
     "name": "Blue-Green Deployment",
     "description": "Running two production environments and cutting traffic between them, so releases and rollbacks happen without downtime",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2480,6 +2649,7 @@
     "name": "Semantic Versioning",
     "description": "A versioning scheme in which the major, minor, and patch numbers communicate the compatibility impact of a release",
     "category": "Methodologies",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2497,6 +2667,7 @@
     "name": "Conventional Commits",
     "description": "A commit message convention that encodes change type and scope, enabling automated changelogs and version bumps",
     "category": "Methodologies",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2513,6 +2684,7 @@
     "name": "HIPAA",
     "description": "United States legislation setting privacy and security requirements for protected health information",
     "category": "Regulatory Compliance",
+    "kind": "protocol",
     "tiers": [
       "Business",
       "Consulting",
@@ -2530,6 +2702,7 @@
     "name": "GDPR",
     "description": "European Union regulation governing the collection, processing, and retention of personal data",
     "category": "Regulatory Compliance",
+    "kind": "protocol",
     "tiers": [
       "Business",
       "Consulting",
@@ -2547,6 +2720,7 @@
     "name": "OWASP",
     "description": "The Open Worldwide Application Security Project and its guidance on the most critical web application security risks",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2564,6 +2738,7 @@
     "name": "Penetration Testing Remediation",
     "description": "Triaging and closing the findings a security assessment produces, and verifying the fixes hold",
     "category": "Security",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2581,6 +2756,7 @@
     "name": "AES-256 Encryption",
     "description": "A symmetric block cipher with a 256-bit key, widely used to protect data at rest",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2599,6 +2775,7 @@
     "name": "HMAC-SHA256",
     "description": "A keyed hash construction used to authenticate a message and verify it has not been altered in transit",
     "category": "Security",
+    "kind": "protocol",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2616,6 +2793,7 @@
     "name": "CSPRNG",
     "description": "A cryptographically secure pseudorandom number generator, suitable for producing keys, tokens, and salts",
     "category": "Security",
+    "kind": "concept",
     "tiers": [
       "DevOps",
       "Back End",
@@ -2633,6 +2811,7 @@
     "name": "Platform Engineering",
     "description": "Building and operating the internal platform — self-service environments, deployment tooling, and paved-road workflows — so product teams ship without owning the underlying infrastructure",
     "category": "Methodologies",
+    "kind": "practice",
     "tiers": [
       "DevOps",
       "Administrator",
@@ -2650,6 +2829,7 @@
     "name": "PHPUnit",
     "description": "the standard unit-testing framework for PHP, providing test case classes, assertions, mocking and code-coverage reporting",
     "category": "Development Tools",
+    "kind": "framework",
     "tiers": [
       "Back End",
       "Software Engineer",

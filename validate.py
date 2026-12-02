@@ -23,6 +23,12 @@ from datetime import date
 NS = uuid.UUID("2d21c062-ad99-5909-a8f9-ca62f3f2901c")  # uuid5(NS_DNS, danieljpost.pro)
 INDENT = 2  # what bare `jq .` emits
 
+# What sort of thing a skill record is; see "Skill kinds" in TODO.md.
+SKILL_KINDS = {"language", "framework", "tool", "platform", "protocol",
+               "practice", "concept", "soft-skill"}
+# What a `supports` entry may point at.
+SUPPORTABLE_KINDS = {"practice", "concept"}
+
 errors: list[str] = []
 warnings: list[str] = []
 
@@ -163,6 +169,7 @@ def main() -> int:
             warn(f"companies.json: {len(names)} records share url {url!r} ({', '.join(names)})")
 
     snames = {s.get("sname") for s in skills}
+    kind_of = {s.get("sname"): s.get("kind") for s in skills}
     company_ids = {c.get("_id") for c in companies}
     gig_ids = {g.get("_id") for g in gigs}
 
@@ -172,6 +179,20 @@ def main() -> int:
         for t in s.get("tiers") or []:
             if t not in tiers:
                 err(f"skill {s.get('sname')!r}: unknown tier {t!r}")
+        if s.get("kind") not in SKILL_KINDS:
+            err(f"skill {s.get('sname')!r}: unknown kind {s.get('kind')!r}")
+        supports = s.get("supports", [])
+        if not isinstance(supports, list):
+            err(f"skill {s.get('sname')!r}: supports must be a list of snames")
+            continue
+        for target in supports:
+            if target == s.get("sname"):
+                err(f"skill {target!r}: supports itself")
+            elif target not in snames:
+                err(f"skill {s.get('sname')!r}: supports unknown skill {target!r}")
+            elif kind_of[target] not in SUPPORTABLE_KINDS:
+                err(f"skill {s.get('sname')!r}: supports {target!r}, which is a "
+                    f"{kind_of[target]}, not a practice or concept")
 
     for r in recs:
         if r.get("gigId") not in gig_ids:
