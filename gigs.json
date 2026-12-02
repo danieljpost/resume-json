@@ -2306,5 +2306,14 @@
         "relevance": 3
       }
     ]
+  },
+  {
+    "_id": "other",
+    "title": "Other",
+    "tiers": [],
+    "gigType": "employee",
+    "shortDesc": "Catch-all for recommendations not tied to a listed gig",
+    "responsibilities": [],
+    "technologies": []
   }
 ]
