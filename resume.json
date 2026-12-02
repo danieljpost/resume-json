@@ -316,6 +316,10 @@
         {
           "skillName": "ci/cd",
           "relevance": 4
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -625,6 +629,10 @@
         {
           "skillName": "mysql",
           "relevance": 8
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -694,6 +702,10 @@
         {
           "skillName": "mssql",
           "relevance": 4
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -762,6 +774,10 @@
         },
         {
           "skillName": "php",
+          "relevance": 8
+        },
+        {
+          "skillName": "mvc",
           "relevance": 8
         }
       ]
@@ -911,6 +927,10 @@
         {
           "skillName": "ci/cd",
           "relevance": 6
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ],
       "blurbs": {
@@ -996,6 +1016,10 @@
         {
           "skillName": "css",
           "relevance": 5
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -1056,6 +1080,10 @@
         },
         {
           "skillName": "composer",
+          "relevance": 9
+        },
+        {
+          "skillName": "mvc",
           "relevance": 9
         }
       ]
@@ -1159,6 +1187,10 @@
         {
           "skillName": "composer",
           "relevance": 2
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 9
         }
       ]
     },
@@ -1240,6 +1272,10 @@
         {
           "skillName": "composer",
           "relevance": 2
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 9
         }
       ]
     },
@@ -1294,6 +1330,10 @@
         {
           "skillName": "wireframes",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 4
         }
       ]
     },
@@ -1356,6 +1396,10 @@
         {
           "skillName": "ui",
           "relevance": 8
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 7
         }
       ]
     },
@@ -1490,6 +1534,10 @@
         {
           "skillName": "ci/cd",
           "relevance": 2
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -1649,7 +1697,8 @@
       "longDesc": "Package Handler unloads and loads trucks",
       "responsibilities": [
         ""
-      ]
+      ],
+      "technologies": []
     },
     {
       "_id": "fedexPkgHandler2",
@@ -1664,7 +1713,8 @@
       "longDesc": "Package Handler unloads and loads trucks",
       "responsibilities": [
         ""
-      ]
+      ],
+      "technologies": []
     },
     {
       "_id": "tdxtech",
@@ -1726,6 +1776,10 @@
         {
           "skillName": "zf2",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -1781,6 +1835,10 @@
         {
           "skillName": "mysql",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -1822,6 +1880,10 @@
         {
           "skillName": "wordpress",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 8
         }
       ]
     },
@@ -1902,6 +1964,10 @@
         {
           "skillName": "ci/cd",
           "relevance": 3
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 8
         }
       ]
     },
@@ -1959,6 +2025,10 @@
         },
         {
           "skillName": "mysql",
+          "relevance": 10
+        },
+        {
+          "skillName": "mvc",
           "relevance": 10
         }
       ]
@@ -2028,6 +2098,10 @@
         {
           "skillName": "mysql",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 8
         }
       ]
     },
@@ -2093,6 +2167,10 @@
         {
           "skillName": "cakephp",
           "relevance": 10
+        },
+        {
+          "skillName": "mvc",
+          "relevance": 10
         }
       ]
     },
@@ -2145,6 +2223,10 @@
         },
         {
           "skillName": "zf2",
+          "relevance": 10
+        },
+        {
+          "skillName": "mvc",
           "relevance": 10
         }
       ]
@@ -2379,6 +2461,10 @@
         {
           "skillName": "platform-engineering",
           "relevance": 6
+        },
+        {
+          "skillName": "terraform",
+          "relevance": 3
         }
       ]
     }
