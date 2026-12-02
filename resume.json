@@ -2672,7 +2672,7 @@
       "name": "MySQL",
       "description": "MySQL is the world's most popular open source database",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "Administrator",
         "DevOps",
@@ -2715,7 +2715,7 @@
       "name": "Memcache",
       "description": "memcached is a high-performance, distributed memory object caching system, generic in nature, but originally intended for use in speeding up dynamic web applications by alleviating database load",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "Administrator",
         "DevOps",
@@ -2737,7 +2737,7 @@
       "name": "Redis",
       "description": "Redis is an in-memory data structure store, used as a database, cache, and message broker",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "Administrator",
         "DevOps",
@@ -2759,7 +2759,7 @@
       "name": "MongoDB",
       "description": "MongoDB is a general purpose, document-based, distributed database built for modern application developers and for the cloud era",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "DevOps",
         "Back End",
@@ -2820,7 +2820,7 @@
       "name": "PostgreSQL",
       "description": "PostgreSQL is a powerful, open source object-relational database system with a strong reputation for reliability, feature robustness, and performance",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "Data",
         "DevOps",
@@ -2840,7 +2840,7 @@
       "name": "Microsoft SQL Server",
       "description": "A relational database management system developed by Microsoft.",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "DevOps",
         "Back End",
@@ -3989,7 +3989,7 @@
       "name": "SQLite",
       "description": "A small, fast, self-contained, high-reliability, full-featured SQL database engine embedded directly into the application",
       "category": "Data",
-      "kind": "tool",
+      "kind": "datastore",
       "tiers": [
         "Data",
         "Back End",
@@ -5101,7 +5101,7 @@
       "name": "Semantic Versioning",
       "description": "A versioning scheme in which the major, minor, and patch numbers communicate the compatibility impact of a release",
       "category": "Methodologies",
-      "kind": "protocol",
+      "kind": "practice",
       "tiers": [
         "DevOps",
         "Back End",
@@ -5119,7 +5119,7 @@
       "name": "Conventional Commits",
       "description": "A commit message convention that encodes change type and scope, enabling automated changelogs and version bumps",
       "category": "Methodologies",
-      "kind": "protocol",
+      "kind": "practice",
       "tiers": [
         "DevOps",
         "Back End",
@@ -5281,7 +5281,7 @@
       "name": "PHPUnit",
       "description": "the standard unit-testing framework for PHP, providing test case classes, assertions, mocking and code-coverage reporting",
       "category": "Development Tools",
-      "kind": "framework",
+      "kind": "tool",
       "tiers": [
         "Back End",
         "Software Engineer",
