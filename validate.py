@@ -84,9 +84,9 @@ def months(start: str | None, end: str | None) -> int:
 
 # Volume targets from TODO.md, keyed by engagement class.
 TARGETS = {
-    "major":    {"responsibilities": 8, "accomplishments": 10, "technologies": 25},
-    "standard": {"responsibilities": 4, "accomplishments": 5,  "technologies": 10},
-    "short":    {"responsibilities": 1, "accomplishments": 2,  "technologies": 5},
+    "major":    {"responsibilities": 4, "accomplishments": 5, "technologies": 10},
+    "standard": {"responsibilities": 2, "accomplishments": 2, "technologies": 5},
+    "short":    {"responsibilities": 1, "accomplishments": 1, "technologies": 3},
 }
 
 

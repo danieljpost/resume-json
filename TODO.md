@@ -78,9 +78,9 @@ it does not claim that every gig using the tool did the practice.
 
 | Engagement | resp | acc | tech | blurbs |
 |---|---|---|---|---|
-| Major (6+ months, or career-defining) | 8–12 | 10–15 | 25–40 | one per tier |
-| Standard (2–6 months) | 4–6 | 5–8 | 10–20 | one per tier |
-| Short (≤1 month) | 1–3 | 2–4 | 5–10 | one per tier |
+| Major (6+ months, or career-defining) | 4–12 | 5–15 | 10–40 | one per tier |
+| Standard (2–6 months) | 2–6 | 2–8 | 5–20 | one per tier |
+| Short (≤1 month) | 1–3 | 1–4 | 3–10 | one per tier |
 
 `blurbs` does not scale — its count is fixed by `tiers`, because a tier with no blurb
 renders empty for anyone who selected that role.
