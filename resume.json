@@ -10,7 +10,6 @@
     "2026.08": "https://raw.githubusercontent.com/danieljpost/resume-json/refs/tags/2026.08/resume.json",
     "2026.08-develop": "https://raw.githubusercontent.com/danieljpost/resume-json/refs/tags/2026.08-develop/resume.json",
     "2026.12": "https://raw.githubusercontent.com/danieljpost/resume-json/refs/tags/2026.12/resume.json",
-    "2026.12-develop": "https://raw.githubusercontent.com/danieljpost/resume-json/refs/tags/2026.12-develop/resume.json",
     "developraw": "https://raw.githubusercontent.com/danieljpost/resume-json/develop/resume.json",
     "masterraw": "https://raw.githubusercontent.com/danieljpost/resume-json/master/resume.json"
   },
