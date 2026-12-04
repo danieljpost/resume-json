@@ -5,7 +5,7 @@ The split files are the source of record; resume.json is built from them and
 never edited by hand. Edit the small file that owns a change, commit it, then
 run this and commit resume.json.
 
-`updated` is set to today's YYYYMMDD only when some other field changed, so
+`updated` is set to today's date (YYYY-MM-DD) only when some other field changed, so
 re-running on unchanged sources leaves resume.json byte-for-byte as it was.
 
     ./assemble.py           write resume.json
@@ -80,12 +80,14 @@ def assemble(directory: str = ".", previous: dict | None = None) -> dict:
         else:
             out[key] = section(load(fn), key)
 
-    today = int(date.today().strftime("%Y%m%d"))
+    today = date.today().isoformat()
     if previous is not None:
         rest = {k: v for k, v in out.items() if k != "updated"}
         prev_rest = {k: v for k, v in previous.items() if k != "updated"}
         if rest == prev_rest and "updated" in previous:
             today = previous["updated"]
+            if isinstance(today, int) or (isinstance(today, str) and len(today) == 8 and today.isdigit()):
+                today = f"{str(today)[:4]}-{str(today)[4:6]}-{str(today)[6:]}"  # legacy YYYYMMDD
     out["updated"] = today
     return out
 

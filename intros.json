@@ -1,16 +1,17 @@
 {
   "about": "The summary paragraph shown at the top of the resume, keyed by tier.",
   "intros": {
-    "Administrator": "Systems Administrator with years of hands-on experience supporting, automating, and optimizing mission critical information systems.",
-    "DevOps": "Skilled DevOps Engineer with years of hands-on experience supporting, automating, and optimizing mission critical deployments in the cloud, leveraging configuration management, CI/CD, and DevOps processes.",
-    "Back End": "I have years of experience creating software using APIs, Databases, HTML and CSS, JavaScript, and PHP and other languages. I'm passionate about performance, robustness, and maintainability in code, as well as integrity and collaboration in teams.",
-    "Front End": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent Front End developer.",
-    "User Experience": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent User Experience developer.",
-    "User Interface": "My dedication to quality, accessibility, robust and clean code, and usability make me an excellent User Experience developer.",
-    "Software Engineer": "Skilled and results-oriented Software Engineer with more than 15 years of experience working in a variety of environments with a breadth of programs and technologies.",
-    "Business": "It is my business to help your business get more work done with less effort, saving you money in the long run.",
-    "Consulting": "I have decades of experience creating software for and on the Internet. I believe in clear, forthright, and unambiguous communication and am passionate about performance, robustness, and maintainability in code, as well as integrity and collaboration in teams.",
-    "Instructor": "I have over 10 years of experience using Web technology. The best parts of that experience have always been when I could share or explain something complex to a junior developer, or when I could help solve a particularly puzzling problem. ",
-    "Team Lead": "A leader plans for goals and challenges rather than responding to them. I am eager to use my broad experience and knowledge to help me lead your product development team to success."
+    "Administrator": "Linux administrator for secure, well-documented servers and container clusters, including systems that hold regulated health data. Strongest where access control and least privilege matter most.",
+    "DevOps": "DevOps engineer for teams that want reliable delivery, from CI pipelines to containerized services in the cloud. Focused on releases that are gated, repeatable and easy to roll back.",
+    "Back End": "Back-end developer with 20+ years of experience, working in PHP and now directing AI coding agents in Rust. Suited to systems where data has to stay correct and private, from schema design to per-user encryption.",
+    "Front End": "Front-end developer for interfaces that are responsive and accessible from the start. Comfortable taking functional and design specifications from early prototype to production.",
+    "User Experience": "User experience developer for products where people need to finish a task quickly and with confidence. Strongest at turning steps that only experts could do into flows anyone on the team can use.",
+    "User Interface": "Interface developer for production web apps and clickable prototypes, for enterprise teams and small businesses alike. Focused on interfaces that match their designs in every supported browser.",
+    "Data": "Developer for the data behind a product, from schema design and ingestion pipelines to the reports customers rely on. Experienced with database migrations on live platforms.",
+    "Software Engineer": "Software engineer with 20+ years of experience, working in PHP and now directing AI coding agents in Rust. Full-stack range, with design decisions grounded in measurement.",
+    "Business": "Engineer who keeps the business case in view, for products where compliance or customer trust decides what gets built.",
+    "Consulting": "Independent consultant since 2009 through Daniel J. Post Consulting. Strongest at turning a client's vision into written requirements and recorded decisions, and at leaving work documented so the client's team can run it.",
+    "Team Lead": "Technical lead for small teams that need a clear engineering process, from branching and release rules to code review, with decisions kept in writing where everyone can see them. Experienced directing AI coding agents while specifications, reviews and final decisions stay in human hands.",
+    "Instructor": "Instructor who makes hard skills approachable for learners of any age, from junior developers to kids trying a new sport. Strongest at explaining things plainly and patiently, and at keeping a group safe and engaged. Comfortable teaching skills and safety rules through games and practice, and supervising children while they learn."
   }
 }

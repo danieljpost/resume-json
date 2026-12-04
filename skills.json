@@ -1542,7 +1542,7 @@
       "Team Lead"
     ],
     "relevance": 10,
-    "expertise": 9,
+    "expertise": 6,
     "url": "https://www.rust-lang.org"
   },
   {
@@ -1575,7 +1575,7 @@
       "Software Engineer"
     ],
     "relevance": 5,
-    "expertise": 4,
+    "expertise": 3,
     "url": "https://webassembly.org"
   },
   {
@@ -1672,7 +1672,7 @@
       "Software Engineer"
     ],
     "relevance": 7,
-    "expertise": 7,
+    "expertise": 4,
     "url": "https://en.wikipedia.org/wiki/Word_embedding"
   },
   {
@@ -1707,7 +1707,7 @@
       "Software Engineer"
     ],
     "relevance": 8,
-    "expertise": 8,
+    "expertise": 5,
     "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
   },
   {
@@ -1727,7 +1727,7 @@
       "Administrator"
     ],
     "relevance": 7,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://openid.net/developers/how-connect-works"
   },
   {
@@ -1746,7 +1746,7 @@
       "Software Engineer"
     ],
     "relevance": 7,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://jwt.io/introduction"
   },
   {
@@ -1800,7 +1800,7 @@
       "Data"
     ],
     "relevance": 9,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
   },
   {
@@ -1834,7 +1834,7 @@
       "Data"
     ],
     "relevance": 9,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://en.wikipedia.org/wiki/Statistical_model_validation"
   },
   {
@@ -1851,7 +1851,7 @@
       "Administrator"
     ],
     "relevance": 8,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://en.wikipedia.org/wiki/Inference_engine"
   },
   {
@@ -1872,7 +1872,7 @@
       "Administrator"
     ],
     "relevance": 7,
-    "expertise": 7,
+    "expertise": 5,
     "url": "https://ollama.com"
   },
   {
@@ -1997,7 +1997,7 @@
       "DevOps"
     ],
     "relevance": 8,
-    "expertise": 8,
+    "expertise": 5,
     "url": "https://actix.rs"
   },
   {
@@ -3215,5 +3215,262 @@
     "relevance": 3,
     "expertise": 2,
     "url": "https://developer.hashicorp.com/terraform"
+  },
+  {
+    "_id": "616a70a7-6a37-5bdf-9475-734e62da1828",
+    "sname": "spacetimedb",
+    "name": "SpacetimeDB",
+    "description": "A relational database that runs application logic as modules inside the database and syncs state to clients in real time",
+    "category": "Data",
+    "kind": "datastore",
+    "tiers": [
+      "Back End",
+      "Data",
+      "Software Engineer"
+    ],
+    "relevance": 8,
+    "expertise": 5,
+    "url": "https://spacetimedb.com"
+  },
+  {
+    "_id": "153ca191-3f46-5c25-b364-fea77367947c",
+    "sname": "leptos",
+    "name": "Leptos",
+    "description": "A Rust web framework for building reactive user interfaces that compile to WebAssembly",
+    "category": "Front End",
+    "kind": "framework",
+    "tiers": [
+      "Front End",
+      "User Interface",
+      "Software Engineer"
+    ],
+    "relevance": 6,
+    "expertise": 4,
+    "url": "https://leptos.dev"
+  },
+  {
+    "_id": "dac7ef33-d7f7-5796-8011-62128bcd8789",
+    "sname": "zola",
+    "name": "Zola",
+    "description": "A static site generator written in Rust, distributed as a single binary",
+    "category": "Front End",
+    "kind": "tool",
+    "tiers": [
+      "Front End",
+      "Software Engineer"
+    ],
+    "relevance": 5,
+    "expertise": 3,
+    "url": "https://www.getzola.org"
+  },
+  {
+    "_id": "53f43450-3c9e-568b-8f5b-e49876ee1d24",
+    "sname": "tera",
+    "name": "Tera",
+    "description": "A Rust template engine with syntax based on Jinja2 and Django templates",
+    "category": "Back End",
+    "kind": "framework",
+    "tiers": [
+      "Back End",
+      "Front End"
+    ],
+    "relevance": 5,
+    "expertise": 3,
+    "url": "https://keats.github.io/tera"
+  },
+  {
+    "_id": "600e2939-7e0f-55b5-a231-4948d131cfa3",
+    "sname": "argon2",
+    "name": "Argon2",
+    "description": "A memory-hard password-hashing function, winner of the Password Hashing Competition",
+    "category": "Security & Compliance",
+    "kind": "concept",
+    "tiers": [
+      "Back End",
+      "Administrator",
+      "Software Engineer"
+    ],
+    "relevance": 5,
+    "expertise": 3,
+    "url": "https://en.wikipedia.org/wiki/Argon2"
+  },
+  {
+    "_id": "d1da7aa0-f416-576f-9fe6-4477ac5f9ba2",
+    "sname": "kustomize",
+    "name": "Kustomize",
+    "description": "A tool for customizing Kubernetes configuration through overlays, without templates",
+    "category": "DevOps & Infrastructure",
+    "kind": "tool",
+    "tiers": [
+      "DevOps"
+    ],
+    "relevance": 3,
+    "expertise": 2,
+    "url": "https://kustomize.io"
+  },
+  {
+    "_id": "7126cd38-4bb8-5edf-ba62-8b199873be42",
+    "sname": "k3s",
+    "name": "k3s",
+    "description": "A lightweight, certified Kubernetes distribution for small hardware and edge machines",
+    "category": "DevOps & Infrastructure",
+    "kind": "platform",
+    "tiers": [
+      "DevOps",
+      "Administrator"
+    ],
+    "relevance": 3,
+    "expertise": 2,
+    "url": "https://k3s.io"
+  },
+  {
+    "_id": "21feb885-2abf-50d5-acdc-33fa9d89b6cb",
+    "sname": "yii",
+    "name": "Yii",
+    "description": "Yii 1.x, a high-performance, component-based PHP framework",
+    "category": "Back End",
+    "kind": "framework",
+    "supports": [
+      "mvc",
+      "orm"
+    ],
+    "tiers": [
+      "Back End",
+      "Front End",
+      "Software Engineer"
+    ],
+    "relevance": 2,
+    "expertise": 6,
+    "url": "https://www.yiiframework.com"
+  },
+  {
+    "_id": "2365d38b-bba4-54f2-ad5a-9309cb4dfa3a",
+    "sname": "svn",
+    "name": "Subversion",
+    "description": "Apache Subversion, a centralized version control system",
+    "category": "Workflow & Collaboration",
+    "kind": "tool",
+    "supports": [
+      "version control"
+    ],
+    "tiers": [
+      "Administrator",
+      "DevOps",
+      "Software Engineer"
+    ],
+    "relevance": 2,
+    "expertise": 5,
+    "url": "https://subversion.apache.org"
+  },
+  {
+    "_id": "972d2f22-4346-536c-b994-d34fc2c33537",
+    "sname": "yui",
+    "name": "YUI",
+    "description": "The Yahoo! User Interface Library, a JavaScript and CSS library for building interactive web applications",
+    "category": "Front End",
+    "kind": "framework",
+    "tiers": [
+      "Front End",
+      "User Interface"
+    ],
+    "relevance": 1,
+    "expertise": 4,
+    "url": "https://clarle.github.io/yui3"
+  },
+  {
+    "_id": "94bf2053-fe58-5d65-8cfa-aed2c9b4e883",
+    "sname": "webhooks",
+    "name": "Webhooks",
+    "description": "HTTP callbacks that let one system notify another when an event happens",
+    "category": "Back End",
+    "kind": "protocol",
+    "supports": [
+      "api"
+    ],
+    "tiers": [
+      "Back End",
+      "Data",
+      "Software Engineer"
+    ],
+    "relevance": 5,
+    "expertise": 6,
+    "url": "https://en.wikipedia.org/wiki/Webhook"
+  },
+  {
+    "_id": "335c5c06-4757-57ce-b06d-e8dc764068a8",
+    "sname": "ssh",
+    "name": "SSH",
+    "description": "Secure Shell, a protocol for secure remote login and command execution",
+    "category": "DevOps & Infrastructure",
+    "kind": "protocol",
+    "tiers": [
+      "Administrator",
+      "DevOps"
+    ],
+    "relevance": 6,
+    "expertise": 8,
+    "url": "https://www.openssh.com"
+  },
+  {
+    "_id": "14436298-2043-584f-8625-f6292a010cec",
+    "sname": "sftp",
+    "name": "SFTP",
+    "description": "SSH File Transfer Protocol, for secure file transfer over SSH",
+    "category": "DevOps & Infrastructure",
+    "kind": "protocol",
+    "tiers": [
+      "Administrator",
+      "DevOps"
+    ],
+    "relevance": 3,
+    "expertise": 6,
+    "url": "https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol"
+  },
+  {
+    "_id": "0d360b69-9d0a-587c-972a-ef4d9b43da93",
+    "sname": "ftp",
+    "name": "FTP",
+    "description": "File Transfer Protocol, for moving files between client and server",
+    "category": "DevOps & Infrastructure",
+    "kind": "protocol",
+    "tiers": [
+      "Administrator",
+      "DevOps"
+    ],
+    "relevance": 2,
+    "expertise": 6,
+    "url": "https://en.wikipedia.org/wiki/File_Transfer_Protocol"
+  },
+  {
+    "_id": "5e9b607d-d6cd-5d91-a0fc-f31669cc3e83",
+    "sname": "code-review",
+    "name": "Code review",
+    "description": "Reviewing other developers' changes before they merge, and acting on review of one's own",
+    "category": "Workflow & Collaboration",
+    "kind": "practice",
+    "tiers": [
+      "Software Engineer",
+      "Team Lead",
+      "Back End",
+      "Front End"
+    ],
+    "relevance": 6,
+    "expertise": 7,
+    "url": "https://en.wikipedia.org/wiki/Code_review"
+  },
+  {
+    "_id": "47ae2ac6-5d61-5500-8c26-a01e78622157",
+    "sname": "pair-programming",
+    "name": "Pair programming",
+    "description": "Two developers working together on the same code, one writing and one reviewing",
+    "category": "Workflow & Collaboration",
+    "kind": "practice",
+    "tiers": [
+      "Software Engineer",
+      "Team Lead"
+    ],
+    "relevance": 4,
+    "expertise": 5,
+    "url": "https://en.wikipedia.org/wiki/Pair_programming"
   }
 ]

@@ -45,7 +45,7 @@
   {
     "_id": "7752d602-3976-5fa1-8a45-7b2e9473adf8",
     "name": "btg",
-    "type": "contractor",
+    "type": "client",
     "fullname": "Build Technology Group",
     "url": "https://buildtechnologygroup.com"
   },
@@ -201,14 +201,6 @@
     "url": "https://visiblecustomer.com"
   },
   {
-    "_id": "2beadf60-48fe-5661-82fc-52ce23c805ed",
-    "name": "threatlvl",
-    "type": "client",
-    "fullname": "ThreatLVL",
-    "url": "https://threatlvl.com",
-    "see": "https://schema.org/Organization"
-  },
-  {
     "_id": "ff89656f-93f7-59e4-97d0-ccc5247ca523",
     "name": "mindora",
     "type": "client",
@@ -242,5 +234,19 @@
     "type": "employer",
     "fullname": "BrokerBin",
     "url": "https://brokerbin.com"
+  },
+  {
+    "_id": "6c5e4d0b-af48-5e79-b6de-a1c49082cd15",
+    "name": "silverdragondesigns",
+    "type": "client",
+    "fullname": "Silver Dragon Designs",
+    "url": "https://github.com/SilverDragonDesigns"
+  },
+  {
+    "_id": "278abc78-4f83-57e1-ab58-3dd43a17a9d1",
+    "name": "cookandjames",
+    "type": "client",
+    "fullname": "Cook and James",
+    "url": "https://www.cookandjames.com"
   }
 ]
