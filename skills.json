@@ -749,7 +749,7 @@
       "Consulting",
       "Team Lead"
     ],
-    "relevance": 5,
+    "relevance": 1,
     "expertise": 6,
     "url": "https://slack.com"
   },
@@ -2469,7 +2469,7 @@
     "_id": "898126f3-c52a-5147-9636-6149c1949ee0",
     "sname": "discord-api",
     "name": "Discord API",
-    "description": "The Discord developer platform used to build bots and deliver automated notifications into team channels",
+    "description": "The Discord developer platform, used to deliver automated notifications into team channels through webhooks",
     "category": "Back End",
     "kind": "platform",
     "tiers": [
