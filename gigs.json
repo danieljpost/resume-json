@@ -1920,6 +1920,36 @@
     "technologies": []
   },
   {
+    "_id": "targetFulfillment",
+    "relevance": 1,
+    "title": "Fulfillment Team Member",
+    "tiers": [
+      "Other"
+    ],
+    "gigType": "employee",
+    "location": "Greater Twin Cities Area",
+    "companyId": "897d2944-49d0-54b5-9ec5-483a21b57d97",
+    "recruiterId": null,
+    "contractorId": null,
+    "startDate": "2020-04-01",
+    "endDate": "2022-03-31",
+    "shortDesc": "Picked and handed off online orders at a Target store during the pandemic",
+    "longDesc": "Picked online orders from the sales floor and backroom with a handheld device, staged them for Order Pickup, and brought Drive Up orders to guests' cars during the pandemic lockdowns",
+    "blurbs": {
+      "Other": "Fulfillment team member at Target during the pandemic lockdowns. Picked online orders from the sales floor and backroom with a handheld device, staged them for Order Pickup, and brought Drive Up orders to guests' cars. Resolved out-of-stock items, worked to pick-time and accuracy standards, and followed contactless-handoff and masking protocols."
+    },
+    "responsibilities": [
+      "Pick online orders from the sales floor and backroom with a handheld device",
+      "Stage completed orders for in-store Order Pickup and hand them to guests",
+      "Bring Drive Up orders out to guests' cars",
+      "Resolve out-of-stock items by finding substitutes or adjusting orders",
+      "Work to pick-time and accuracy standards",
+      "Follow pandemic safety protocols: contactless handoffs, masking and distancing"
+    ],
+    "accomplishments": [],
+    "technologies": []
+  },
+  {
     "_id": "tdxtech",
     "relevance": 4,
     "title": "PHP Developer",

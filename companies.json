@@ -262,5 +262,12 @@
     "type": "employer",
     "fullname": "Working America",
     "url": "https://workingamerica.org"
+  },
+  {
+    "_id": "897d2944-49d0-54b5-9ec5-483a21b57d97",
+    "name": "targetemployer",
+    "type": "employer",
+    "fullname": "Target Corporation",
+    "url": "https://target.com"
   }
 ]
