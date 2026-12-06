@@ -1953,14 +1953,15 @@
       "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
       "startDate": "2024-07-15",
       "endDate": "2024-12-08",
-      "shortDesc": "Unloaded and scanned packages from large inbound trucks on overnight shifts at FedEx",
-      "longDesc": "Unloaded large inbound trucks, scanned packages, and handled heavy and irregular freight on overnight shifts",
+      "shortDesc": "Unloaded, loaded and scanned packages on large trucks on overnight shifts at FedEx",
+      "longDesc": "Unloaded inbound and loaded outbound large trucks, scanned packages, and handled heavy and irregular freight on overnight shifts",
       "blurbs": {
-        "Other": "Overnight package handler at FedEx. Unloaded large inbound trucks and scanned packages as they came off. Handled heavy and irregular freight with safe-lifting technique, kept pace in trailer heat and cold, and worked into the holiday peak season with reliable attendance."
+        "Other": "Overnight package handler at FedEx. Unloaded inbound and loaded outbound large trucks, scanning packages as they moved. Handled heavy and irregular freight with safe-lifting technique, kept pace in trailer heat and cold, and worked into the holiday peak season with reliable attendance."
       },
       "responsibilities": [
         "Unload large inbound trucks",
-        "Scan packages as they are unloaded",
+        "Load large outbound trucks",
+        "Scan packages as they are unloaded and loaded",
         "Lift heavy and irregular freight using safe-lifting technique and PPE",
         "Keep pace with the facility's rate standard on overnight shifts, in trailer heat and cold"
       ],
