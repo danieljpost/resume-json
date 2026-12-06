@@ -1945,7 +1945,9 @@
       "_id": "fedexPkgHandler",
       "relevance": 1,
       "title": "Package Handler",
-      "tiers": [],
+      "tiers": [
+        "Other"
+      ],
       "gigType": "employee",
       "location": "Greater Twin Cities Area",
       "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1962,7 +1964,9 @@
       "_id": "fedexPkgHandler2",
       "relevance": 1,
       "title": "Package Handler",
-      "tiers": [],
+      "tiers": [
+        "Other"
+      ],
       "gigType": "employee",
       "location": "Greater Twin Cities Area",
       "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1980,7 +1984,8 @@
       "relevance": 1,
       "title": "Summer Camp Counselor",
       "tiers": [
-        "Instructor"
+        "Instructor",
+        "Other"
       ],
       "gigType": "employee",
       "location": "Saint Paul",
@@ -2015,7 +2020,9 @@
       "_id": "workingamerica",
       "relevance": 1,
       "title": "Canvasser",
-      "tiers": [],
+      "tiers": [
+        "Other"
+      ],
       "gigType": "employee",
       "location": "Saint Paul",
       "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
@@ -2039,7 +2046,9 @@
       "_id": "workingamerica2",
       "relevance": 1,
       "title": "Campaign Field Staff",
-      "tiers": [],
+      "tiers": [
+        "Other"
+      ],
       "gigType": "employee",
       "location": "Saint Paul",
       "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
@@ -2865,7 +2874,8 @@
     "Business",
     "Consulting",
     "Team Lead",
-    "Instructor"
+    "Instructor",
+    "Other"
   ],
   "intros": {
     "Administrator": "Linux administrator for secure, well-documented servers and container clusters, including systems that hold regulated health data. Strongest where access control and least privilege matter most. Comfortable building hardened machines from a base OS and controlling which software gets installed on them.",
@@ -4393,7 +4403,9 @@
         "Software Engineer",
         "Business",
         "Consulting",
-        "Team Lead"
+        "Team Lead",
+        "Instructor",
+        "Other"
       ],
       "relevance": 8,
       "expertise": 4,
