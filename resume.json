@@ -1976,6 +1976,90 @@
       "technologies": []
     },
     {
+      "_id": "verticalendeavors",
+      "relevance": 1,
+      "title": "Summer Camp Counselor",
+      "tiers": [
+        "Instructor"
+      ],
+      "gigType": "employee",
+      "location": "Saint Paul",
+      "companyId": "8b7c09ad-a83d-53bd-88f8-328a42dd0ca9",
+      "recruiterId": null,
+      "contractorId": null,
+      "startDate": "2025-06-01",
+      "endDate": "2025-08-31",
+      "shortDesc": "Taught bouldering, movement and safe falling to children aged 6–13 at a climbing gym's summer camp",
+      "longDesc": "Counselor at a Twin Cities climbing gym's summer camp, co-leading groups of children aged 6–13 through nine weekly sessions\nTaught bouldering, climbing movement and safe falling; belayed climbers and enforced wall safety rules\nSupervised campers through full camp days and talked with parents at drop-off and pickup",
+      "blurbs": {
+        "Instructor": "Summer camp counselor at Vertical Endeavors, a Twin Cities climbing gym, through the nine weekly sessions of 2025. On a team of two to three counselors, co-led groups of 10–12 children in two age groups, Base Camp (6–9) and Peak Experience (10–13). Taught bouldering, climbing movement and safe falling. Belayed climbers as a gym-certified belayer and enforced wall safety rules. Supervised campers through full camp days, handled behavior and conflicts, and was the counselor parents talked to at drop-off and pickup."
+      },
+      "responsibilities": [
+        "Co-lead groups of 10–12 campers on a team of two to three counselors, across two age groups: Base Camp (6–9) and Peak Experience (10–13)",
+        "Teach bouldering, climbing movement, and how to fall safely",
+        "Belay climbers as a gym-certified belayer, and enforce wall safety rules",
+        "Supervise campers through the camp day, handling behavior and conflicts",
+        "Talk with parents at drop-off and pickup"
+      ],
+      "accomplishments": [
+        "Worked all nine weekly sessions of the 2025 summer camp, full time"
+      ],
+      "technologies": [
+        {
+          "skillName": "training",
+          "relevance": 10
+        }
+      ]
+    },
+    {
+      "_id": "workingamerica",
+      "relevance": 1,
+      "title": "Canvasser",
+      "tiers": [],
+      "gigType": "employee",
+      "location": "Saint Paul",
+      "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
+      "recruiterId": null,
+      "contractorId": null,
+      "startDate": "2026-06-01",
+      "endDate": "2026-08-31",
+      "shortDesc": "Canvassed Minnesota neighborhoods door to door, signing up Working America members",
+      "longDesc": "Canvassed assigned areas across Minnesota door to door, signing up Working America members, and recorded every contact in MiniVAN",
+      "responsibilities": [
+        "Canvass assigned areas across Minnesota door to door, signing up Working America members",
+        "Record every contact in MiniVAN on a company-provided tablet",
+        "Work field shifts of 20–30 hours a week, from noon until the area was finished, often as late as 9 p.m."
+      ],
+      "accomplishments": [
+        "Consistently met daily door-knock and conversation quotas"
+      ],
+      "technologies": []
+    },
+    {
+      "_id": "workingamerica2",
+      "relevance": 1,
+      "title": "Campaign Field Staff",
+      "tiers": [],
+      "gigType": "employee",
+      "location": "Saint Paul",
+      "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
+      "recruiterId": null,
+      "contractorId": null,
+      "startDate": "2026-10-01",
+      "endDate": "2026-11-03",
+      "shortDesc": "Rehired to knock doors for Working America's 2026 get-out-the-vote push",
+      "longDesc": "Knocked doors across Minnesota for Working America's 2026 get-out-the-vote push, helping supporters of endorsed candidates make a plan to vote and surveying voters on the issues that mattered most to them",
+      "responsibilities": [
+        "Knock doors to help supporters of endorsed candidates make a plan to vote",
+        "Survey voters on the issues most important to them and how strongly they supported endorsed candidates",
+        "Record contacts and survey answers in MiniVAN on a company-provided tablet"
+      ],
+      "accomplishments": [
+        "Rehired by Working America to help finish the 2026 election season"
+      ],
+      "technologies": []
+    },
+    {
       "_id": "tdxtech",
       "relevance": 4,
       "title": "PHP Developer",
@@ -2780,7 +2864,8 @@
     "User Interface",
     "Business",
     "Consulting",
-    "Team Lead"
+    "Team Lead",
+    "Instructor"
   ],
   "intros": {
     "Administrator": "Linux administrator for secure, well-documented servers and container clusters, including systems that hold regulated health data. Strongest where access control and least privilege matter most. Comfortable building hardened machines from a base OS and controlling which software gets installed on them.",
@@ -6533,6 +6618,20 @@
       "type": "client",
       "fullname": "Cook and James",
       "url": "https://www.cookandjames.com"
+    },
+    {
+      "_id": "8b7c09ad-a83d-53bd-88f8-328a42dd0ca9",
+      "name": "verticalendeavors",
+      "type": "employer",
+      "fullname": "Vertical Endeavors",
+      "url": "https://verticalendeavors.com"
+    },
+    {
+      "_id": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
+      "name": "workingamerica",
+      "type": "employer",
+      "fullname": "Working America",
+      "url": "https://workingamerica.org"
     }
   ]
 }
