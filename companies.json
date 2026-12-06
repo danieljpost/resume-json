@@ -248,5 +248,19 @@
     "type": "client",
     "fullname": "Cook and James",
     "url": "https://www.cookandjames.com"
+  },
+  {
+    "_id": "8b7c09ad-a83d-53bd-88f8-328a42dd0ca9",
+    "name": "verticalendeavors",
+    "type": "employer",
+    "fullname": "Vertical Endeavors",
+    "url": "https://verticalendeavors.com"
+  },
+  {
+    "_id": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
+    "name": "workingamerica",
+    "type": "employer",
+    "fullname": "Working America",
+    "url": "https://workingamerica.org"
   }
 ]
