@@ -1793,7 +1793,12 @@
       "Worked into the holiday peak season",
       "Kept reliable attendance on overnight shifts"
     ],
-    "technologies": []
+    "technologies": [
+      {
+        "skillName": "material handling",
+        "relevance": 10
+      }
+    ]
   },
   {
     "_id": "fedexPkgHandler2",
@@ -1822,7 +1827,12 @@
       "Rehired by FedEx for a second stint",
       "Kept reliable attendance on overnight shifts"
     ],
-    "technologies": []
+    "technologies": [
+      {
+        "skillName": "material handling",
+        "relevance": 10
+      }
+    ]
   },
   {
     "_id": "verticalendeavors",
@@ -1959,7 +1969,16 @@
     "accomplishments": [
       "Kept reliable attendance"
     ],
-    "technologies": []
+    "technologies": [
+      {
+        "skillName": "material handling",
+        "relevance": 6
+      },
+      {
+        "skillName": "order picking",
+        "relevance": 10
+      }
+    ]
   },
   {
     "_id": "tdxtech",
