@@ -90,9 +90,11 @@ renders empty for anyone who selected that role.
 
 1. Every `technologies[].skillName` resolves in skills.json. **Clean as of 2026-08-18.**
 2. `set(blurbs) ⊆ set(tiers)`. **Clean as of 2026-08-18.**
-3. Every gig declares `tiers`. An empty list is deliberate: the gig has no tech role and
-   no role resume shows it (the FedEx package-handler gigs, the catch-all `other`), so it
-   is exempt from the blurb and volume targets. **Clean as of 2026-12-02.**
+3. Every gig declares `tiers`. An empty list is deliberate: no role resume shows the gig
+   (the catch-all `other`), so it is exempt from the blurb and volume targets. Gigs whose
+   tiers are all non-technical (`Instructor`, `Other`) are exempt from the volume targets
+   only. `Other` collects non-technical jobs: FedEx, Working America, Vertical Endeavors
+   (2026-12-05). **Clean as of 2026-12-05.**
 4. Every skill has a valid `kind`, and every `supports` entry resolves to a skill of
    kind `practice` or `concept`.
 

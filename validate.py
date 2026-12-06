@@ -31,9 +31,10 @@ SKILL_KINDS = {"language", "framework", "tool", "platform", "protocol",
                "practice", "concept", "soft-skill", "datastore"}
 # What a `supports` entry may point at.
 SUPPORTABLE_KINDS = {"practice", "concept"}
-# Tiers for work outside the technical gig spec (teaching, so far). A gig whose
-# tiers are all in this set skips the volume targets, which assume technical work.
-NON_TECHNICAL_TIERS = {"Instructor"}
+# Tiers for work outside the technical gig spec: teaching, and the "Other" tier
+# that collects non-technical jobs. A gig whose tiers are all in this set skips
+# the volume targets, which assume technical work.
+NON_TECHNICAL_TIERS = {"Instructor", "Other"}
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -216,8 +217,8 @@ def main() -> int:
     for g in gigs:
         gid = g.get("_id", "<no id>")
         declared = g.get("tiers")
-        # `tiers: []` is deliberate: a gig with no tech role (package handler,
-        # the catch-all "other") that no role resume ever shows. A missing or
+        # `tiers: []` is deliberate: a gig no role resume ever shows, such as
+        # the catch-all `other` gig that holds stray recommendations. A missing or
         # null `tiers` is an omission, and an error.
         hidden = declared == []
         gt = declared or []

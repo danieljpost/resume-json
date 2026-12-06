@@ -1769,7 +1769,9 @@
     "_id": "fedexPkgHandler",
     "relevance": 1,
     "title": "Package Handler",
-    "tiers": [],
+    "tiers": [
+      "Other"
+    ],
     "gigType": "employee",
     "location": "Greater Twin Cities Area",
     "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1786,7 +1788,9 @@
     "_id": "fedexPkgHandler2",
     "relevance": 1,
     "title": "Package Handler",
-    "tiers": [],
+    "tiers": [
+      "Other"
+    ],
     "gigType": "employee",
     "location": "Greater Twin Cities Area",
     "companyId": "1d1c49ae-6883-55b9-aee6-e445b841c755",
@@ -1804,7 +1808,8 @@
     "relevance": 1,
     "title": "Summer Camp Counselor",
     "tiers": [
-      "Instructor"
+      "Instructor",
+      "Other"
     ],
     "gigType": "employee",
     "location": "Saint Paul",
@@ -1839,7 +1844,9 @@
     "_id": "workingamerica",
     "relevance": 1,
     "title": "Canvasser",
-    "tiers": [],
+    "tiers": [
+      "Other"
+    ],
     "gigType": "employee",
     "location": "Saint Paul",
     "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
@@ -1863,7 +1870,9 @@
     "_id": "workingamerica2",
     "relevance": 1,
     "title": "Campaign Field Staff",
-    "tiers": [],
+    "tiers": [
+      "Other"
+    ],
     "gigType": "employee",
     "location": "Saint Paul",
     "companyId": "f668991f-35db-56a8-b9f0-68ee57cc7d94",
