@@ -31,6 +31,9 @@ SKILL_KINDS = {"language", "framework", "tool", "platform", "protocol",
                "practice", "concept", "soft-skill", "datastore"}
 # What a `supports` entry may point at.
 SUPPORTABLE_KINDS = {"practice", "concept"}
+# Tiers for work outside the technical gig spec (teaching, so far). A gig whose
+# tiers are all in this set skips the volume targets, which assume technical work.
+NON_TECHNICAL_TIERS = {"Instructor"}
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -268,8 +271,9 @@ def main() -> int:
         for r in set(resp) & set(acc):
             warn(f"gig {gid}: a responsibility duplicates an accomplishment verbatim — {r[:60]!r}")
 
-        # volume; a hidden gig renders nowhere, so it has no targets to miss
-        if hidden:
+        # volume; a hidden gig renders nowhere, so it has no targets to miss, and
+        # a non-technical gig is not held to targets written for technical work
+        if hidden or set(gt) <= NON_TECHNICAL_TIERS:
             continue
         cls = engagement_class(months(g.get("startDate"), g.get("endDate")))
         for field, floor in TARGETS[cls].items():
