@@ -20,8 +20,21 @@ import sys
 import uuid
 from datetime import date
 
+sys.dont_write_bytecode = True  # importing assemble must not leave __pycache__ behind
+import assemble  # noqa: E402
+
 NS = uuid.UUID("2d21c062-ad99-5909-a8f9-ca62f3f2901c")  # uuid5(NS_DNS, danieljpost.pro)
 INDENT = 2  # what bare `jq .` emits
+
+# What sort of thing a skill record is; see "Skill kinds" in TODO.md.
+SKILL_KINDS = {"language", "framework", "tool", "platform", "protocol",
+               "practice", "concept", "soft-skill", "datastore"}
+# What a `supports` entry may point at.
+SUPPORTABLE_KINDS = {"practice", "concept"}
+# Tiers for work outside the technical gig spec: teaching, and the "Other" tier
+# that collects non-technical jobs. A gig whose tiers are all in this set skips
+# the volume targets, which assume technical work.
+NON_TECHNICAL_TIERS = {"Instructor", "Other"}
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -78,9 +91,9 @@ def months(start: str | None, end: str | None) -> int:
 
 # Volume targets from TODO.md, keyed by engagement class.
 TARGETS = {
-    "major":    {"responsibilities": 8, "accomplishments": 10, "technologies": 25},
-    "standard": {"responsibilities": 4, "accomplishments": 5,  "technologies": 10},
-    "short":    {"responsibilities": 1, "accomplishments": 2,  "technologies": 5},
+    "major":    {"responsibilities": 4, "accomplishments": 5, "technologies": 10},
+    "standard": {"responsibilities": 2, "accomplishments": 2, "technologies": 5},
+    "short":    {"responsibilities": 1, "accomplishments": 1, "technologies": 3},
 }
 
 
@@ -142,14 +155,18 @@ def main() -> int:
     categories = set(section(files.get("skillCategories.json", {}), "skillCategories"))
 
     # --- split files must agree with the monolith -------------------------
-    for fn, key in (("gigs.json", "gigs"), ("skills.json", "skills"),
-                    ("companies.json", "companies"),
-                    ("recommendations.json", "recommendations"),
-                    ("tiers.json", "tiers"), ("gigTypes.json", "gigTypes"),
-                    ("skillCategories.json", "skillCategories"), ("me.json", "me")):
-        if fn in files and key in resume:
-            if section(files[fn], key) != resume[key]:
-                err(f"{fn} disagrees with resume.json[{key!r}]")
+    # resume.json is built by assemble.py; any difference means it is stale.
+    try:
+        built = assemble.assemble(".", resume)
+    except (OSError, KeyError, ValueError) as e:
+        err(f"assemble.py cannot build resume.json: {e}")
+    else:
+        for key, fn in assemble.LAYOUT:
+            if key != "updated" and built[key] != resume.get(key):
+                err(f"{fn} disagrees with resume.json[{key!r}] (run ./assemble.py)")
+        extra = set(resume) - set(built)
+        if extra:
+            err(f"resume.json has keys no split file supplies: {sorted(extra)}")
 
     # --- identity ---------------------------------------------------------
     check_ids(skills, "skills.json", "sname", hard=True)
@@ -163,6 +180,7 @@ def main() -> int:
             warn(f"companies.json: {len(names)} records share url {url!r} ({', '.join(names)})")
 
     snames = {s.get("sname") for s in skills}
+    kind_of = {s.get("sname"): s.get("kind") for s in skills}
     company_ids = {c.get("_id") for c in companies}
     gig_ids = {g.get("_id") for g in gigs}
 
@@ -172,6 +190,20 @@ def main() -> int:
         for t in s.get("tiers") or []:
             if t not in tiers:
                 err(f"skill {s.get('sname')!r}: unknown tier {t!r}")
+        if s.get("kind") not in SKILL_KINDS:
+            err(f"skill {s.get('sname')!r}: unknown kind {s.get('kind')!r}")
+        supports = s.get("supports", [])
+        if not isinstance(supports, list):
+            err(f"skill {s.get('sname')!r}: supports must be a list of snames")
+            continue
+        for target in supports:
+            if target == s.get("sname"):
+                err(f"skill {target!r}: supports itself")
+            elif target not in snames:
+                err(f"skill {s.get('sname')!r}: supports unknown skill {target!r}")
+            elif kind_of[target] not in SUPPORTABLE_KINDS:
+                err(f"skill {s.get('sname')!r}: supports {target!r}, which is a "
+                    f"{kind_of[target]}, not a practice or concept")
 
     for r in recs:
         if r.get("gigId") not in gig_ids:
@@ -184,10 +216,15 @@ def main() -> int:
 
     for g in gigs:
         gid = g.get("_id", "<no id>")
-        gt = g.get("tiers") or []
+        declared = g.get("tiers")
+        # `tiers: []` is deliberate: a gig no role resume ever shows, such as
+        # the catch-all `other` gig that holds stray recommendations. A missing or
+        # null `tiers` is an omission, and an error.
+        hidden = declared == []
+        gt = declared or []
 
-        if not gt:
-            err(f"gig {gid}: declares no tiers")
+        if not isinstance(declared, list):
+            err(f"gig {gid}: declares no tiers (use tiers: [] for a gig no role resume shows)")
         for t in gt:
             if t not in tiers:
                 err(f"gig {gid}: unknown tier {t!r}")
@@ -211,7 +248,8 @@ def main() -> int:
         # blurbs: object keyed by tier, one per declared tier
         b = g.get("blurbs")
         if b is None:
-            warn(f"gig {gid}: no blurbs, but declares {len(gt)} tier(s)")
+            if not hidden:
+                warn(f"gig {gid}: no blurbs, but declares {len(gt)} tier(s)")
         elif not isinstance(b, dict):
             err(f"gig {gid}: blurbs is {type(b).__name__}, must be an object keyed by tier")
         else:
@@ -234,7 +272,10 @@ def main() -> int:
         for r in set(resp) & set(acc):
             warn(f"gig {gid}: a responsibility duplicates an accomplishment verbatim — {r[:60]!r}")
 
-        # volume
+        # volume; a hidden gig renders nowhere, so it has no targets to miss, and
+        # a non-technical gig is not held to targets written for technical work
+        if hidden or set(gt) <= NON_TECHNICAL_TIERS:
+            continue
         cls = engagement_class(months(g.get("startDate"), g.get("endDate")))
         for field, floor in TARGETS[cls].items():
             have = len(g.get(field) or [])

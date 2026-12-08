@@ -3,13 +3,13 @@
 1) [X] Split Gigs out into gigs.json
 1) [X] Split Companies out into companies.json
 1) [X] Split Skills out into skills.json
-1) [ ] and so forth — `versions` and `intros` still have no split file
-1) [ ] When I want to update those sections, update the small file, commit the changes, then update the main resume.json file — not yet the actual practice; as of 2026-08-12 the split files were regenerated *from* resume.json
+1) [X] and so forth — `versions.json`, `intros.json`, and `meta.json` (`$id`, `title`, `branch`, `tag`) as of 2026-12-02. Every top-level key of resume.json now comes from a split file except `updated`
+1) [X] When I want to update those sections, update the small file, commit the changes, then update the main resume.json file — `./assemble.py` as of 2026-12-02 builds resume.json from the split files and sets `updated` only when something else changed; `./assemble.py --check` and `./validate.py` both fail when resume.json is stale. Never edit resume.json by hand
 1) [ ] locate who recruited me for each of the last like 15 years worth of gigs, link them in LinkedIn
 1) [ ] write a script or 7 to reduce the canonicals .json file into standard formats like https://jsonresume.org/schema, based on query e.g. jobtype=devops & verbosity=2. Probably just fucking brute-force the generation as a CI/CD step
 1) [ ] publish schemas at https://eatthebillionaires.pro/schema/resume.schema.json et al.
-1) [X] use like https://schema.org/Person — `me` carries @context=https://schema.org, @type=Person, see=https://schema.org/Person. Note only 2 of 33 companies carry see=https://schema.org/Organization, so the Organization side is barely started (jsonresume is covered above)
-1) [ ] push those things into mongodb for maintenance
+1) [X] use like https://schema.org/Person — `me` carries @context=https://schema.org, @type=Person, see=https://schema.org/Person. Note only 2 of 33 companies carry see=https://schema.org/Organization, so the Organization side is barely started
+1) [ ] convert to https://jsonresume.org/schema
 1) [ ] write an API using express or Rust or whatever to serve those files as if they weren't just static data
 1) [ ] find a good tool to serve those out also as an API with like GraphQL
 1) [ ] find a new url shortener; danieljpost.net is moot
@@ -47,18 +47,41 @@ before 2026-08-18, where the lone responsibility duplicated accomplishments[0] v
 10 = the gig was built in it, 8–9 = daily, 5–7 = substantial, 2–4 = touched lightly.
 `skillName` must resolve to an `sname` in skills.json.
 
+`technologies` covers every skill kind, practices as well as tools.
+
 **`blurbs` — the same gig retold per role.** A `{tier: prose}` object, one entry per
 declared tier, each retelling the engagement from that role's angle so a reader who
-selected "DevOps" gets the DevOps story. Denser than an accomplishment; the good ones
-run 300–600 characters. The only narrative field.
+selected "DevOps" gets the DevOps story. Denser than an accomplishment; at most 600 characters, with no minimum: a gig with
+less to say gets a shorter blurb, never filler. The only narrative field.
+
+#### Skill kinds
+
+Every record in skills.json carries a `kind`, which says what sort of thing it is.
+`category` is a separate axis: it says what topic the thing belongs to.
+
+| `kind` | Meaning | Example |
+|---|---|---|
+| `language` | programming, query, or markup language | `php` |
+| `framework` | framework or library that code is built on | `react` |
+| `tool` | product that is installed or used | `argocd` |
+| `platform` | operating system, runtime, or hosted service | `aws` |
+| `datastore` | database, cache, or other store that data lives in | `postgres` |
+| `protocol` | protocol, standard, or regulation | `oauth` |
+| `practice` | something I do | `ci/cd` |
+| `concept` | pattern, technique, or idea applied | `microservices` |
+| `soft-skill` | soft skill or work attribute | `training` |
+
+`supports` is an optional list of snames naming the practices or concepts a record
+serves, e.g. `argocd` supports `ci/cd` and `gitops`. A link says what the tool is for;
+it does not claim that every gig using the tool did the practice.
 
 #### Volume, scaled to the engagement
 
 | Engagement | resp | acc | tech | blurbs |
 |---|---|---|---|---|
-| Major (6+ months, or career-defining) | 8–12 | 10–15 | 25–40 | one per tier |
-| Standard (2–6 months) | 4–6 | 5–8 | 10–20 | one per tier |
-| Short (≤1 month) | 1–3 | 2–4 | 5–10 | one per tier |
+| Major (6+ months, or career-defining) | 4–12 | 5–15 | 10–40 | one per tier |
+| Standard (2–6 months) | 2–6 | 2–8 | 5–20 | one per tier |
+| Short (≤1 month) | 1–3 | 1–4 | 3–10 | one per tier |
 
 `blurbs` does not scale — its count is fixed by `tiers`, because a tier with no blurb
 renders empty for anyone who selected that role.
@@ -67,8 +90,13 @@ renders empty for anyone who selected that role.
 
 1. Every `technologies[].skillName` resolves in skills.json. **Clean as of 2026-08-18.**
 2. `set(blurbs) ⊆ set(tiers)`. **Clean as of 2026-08-18.**
-3. Every gig declares at least one tier. **Violated** by ezXchanges, starkey,
-   fedexPkgHandler, fedexPkgHandler2.
+3. Every gig declares `tiers`. An empty list is deliberate: no role resume shows the gig
+   (the catch-all `other`), so it is exempt from the blurb and volume targets. Gigs whose
+   tiers are all non-technical (`Instructor`, `Other`) are exempt from the volume targets
+   only. `Other` collects non-technical jobs: FedEx, Working America, Vertical Endeavors
+   (2026-12-05). **Clean as of 2026-12-05.**
+4. Every skill has a valid `kind`, and every `supports` entry resolves to a skill of
+   kind `practice` or `concept`.
 
 Goal state promotes #2 to equality: `set(blurbs) == set(tiers)`.
 

@@ -1,20 +1,12 @@
 [
-  "Operating Systems",
-  "System Tools",
+  "Back End",
+  "Front End",
   "Data",
   "AI",
-  "Servers",
-  "Programming Languages",
-  "Design Patterns",
-  "Development Tools",
-  "Performance Tools",
-  "Deployment Tools",
-  "Cloud Technologies",
-  "Libraries",
-  "Security",
-  "Regulatory Compliance",
-  "Methodologies",
-  "Project Management",
-  "Remote Working Tools",
-  "Frameworks"
+  "DevOps & Infrastructure",
+  "Security & Compliance",
+  "Testing & Observability",
+  "Architecture & Design",
+  "Workflow & Collaboration",
+  "Operations"
 ]
