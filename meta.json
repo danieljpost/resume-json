@@ -1,9 +1,9 @@
 {
   "about": "Top-level fields of resume.json that describe the document itself. assemble.py copies them in and sets `updated`.",
   "meta": {
-    "$id": "https://danieljpost.pro/resume.json",
+    "$id": "https://danieljpost.pro/2027.01/resume.json",
     "title": "Daniel J. Post's Resume, as a raw JSON file",
-    "branch": "master",
-    "tag": "2026.12"
+    "branch": "2027.01",
+    "tag": "2027.01"
   }
 }
