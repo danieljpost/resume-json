@@ -1,9 +1,9 @@
 {
-  "$id": "https://danieljpost.pro/resume-develop/resume.json",
+  "$id": "https://danieljpost.pro/resume.json",
   "title": "Daniel J. Post's Resume, as a raw JSON file",
   "updated": "2026-12-07",
-  "branch": "develop",
-  "tag": "2026.12-develop",
+  "branch": "master",
+  "tag": "2026.12",
   "versions": {
     "canonical": "https://danieljpost.pro/resume.json",
     "beta": "https://danieljpost.pro/v1/resume.json",
