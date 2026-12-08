@@ -2,7 +2,6 @@
   "about": "Where each published version of resume.json is served, keyed by name.",
   "versions": {
     "canonical": "https://danieljpost.pro/resume.json",
-    "beta": "https://danieljpost.pro/v1/resume.json",
     "masterraw": "https://raw.githubusercontent.com/danieljpost/resume-json/master/resume.json"
   }
 }

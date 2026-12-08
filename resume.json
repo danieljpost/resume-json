@@ -6,7 +6,6 @@
   "tag": "2026.12",
   "versions": {
     "canonical": "https://danieljpost.pro/resume.json",
-    "beta": "https://danieljpost.pro/v1/resume.json",
     "masterraw": "https://raw.githubusercontent.com/danieljpost/resume-json/master/resume.json"
   },
   "recommendations": [
