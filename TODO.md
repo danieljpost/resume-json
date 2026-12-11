@@ -18,6 +18,7 @@
 1) [ ] create a quick bash/Rust script to concatenate all .json files into $timestamp.resume.json then open that file in code for formatting and testing.
 1) [ ] Recommendations should be instance of https://schema.org/Recommendation
 1) [X] flesh out Target role — done 2026-08-18 in 5452eca: 6 responsibilities, 8 accomplishments, 11 technologies, and a blurb for all 10 declared tiers. Project Slingshot was a Jira-backed CMS for Target.com; the ZF2/PHP interface layer abstracted JQL behind a query builder and repository layer so content staff never wrote a Jira query. See the gig-record spec below for the shape the rest of the gigs should follow
+1) [ ] update answers about downtime: working out, personal projects, donating plasma, community contributions
 
 ### What every gig record should contain
 
